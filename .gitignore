@@ -3,6 +3,7 @@ venv
 .cache
 *.mp3
 *.wav
-__pycache__/
 *.pyc
+*.env
 .env
+__pycache__/
