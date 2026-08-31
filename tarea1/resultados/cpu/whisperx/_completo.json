@@ -1,0 +1,312 @@
+{
+  "call-center-short.wav": {
+    "texto": "Con tarjeta. Ok, ya le quedaría su mensualidad, si usted así lo quiere, de 379 pesos al mes, señorita. Es lo que pagaría mes a mes, sin problema. ¿Qué le parece? Me estaría economizando más que nada, si se da cuenta. Sí, de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan. Así es. Y bajar mi mensualidad, pero no me había comunicado y tampoco había acudido a algunos cursos. ¿Cómo podría continuar con el trámite? ¿Tú me podrías apoyar con eso? Claro, sin problema. Yo le puedo estar apoyando con su trámite.",
+    "segmentos": [
+      {
+        "start": 1.195,
+        "end": 2.175,
+        "text": "Con tarjeta.",
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 2.616,
+        "end": 8.858,
+        "text": "Ok, ya le quedaría su mensualidad, si usted así lo quiere, de 379 pesos al mes, señorita.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 8.958,
+        "end": 11.019,
+        "text": "Es lo que pagaría mes a mes, sin problema.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 11.039,
+        "end": 12.32,
+        "text": "¿Qué le parece?",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 12.36,
+        "end": 14.601,
+        "text": "Me estaría economizando más que nada, si se da cuenta.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 14.621,
+        "end": 20.823,
+        "text": "Sí, de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan.",
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 20.883,
+        "end": 21.403,
+        "text": "Así es.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 21.423,
+        "end": 27.546,
+        "text": "Y bajar mi mensualidad, pero no me había comunicado y tampoco había acudido a algunos cursos.",
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 28.661,
+        "end": 31.275,
+        "text": "¿Cómo podría continuar con el trámite?",
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 31.517,
+        "end": 32.764,
+        "text": "¿Tú me podrías apoyar con eso?",
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 33.065,
+        "end": 33.89,
+        "text": "Claro, sin problema.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 33.93,
+        "end": 35.901,
+        "text": "Yo le puedo estar apoyando con su trámite.",
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "dialogo": [
+      [
+        "SPEAKER_01",
+        "Con tarjeta."
+      ],
+      [
+        "SPEAKER_00",
+        "Ok, ya le quedaría su mensualidad, si usted así lo quiere, de 379 pesos al mes, señorita."
+      ],
+      [
+        "SPEAKER_00",
+        "Es lo que pagaría mes a mes, sin problema."
+      ],
+      [
+        "SPEAKER_00",
+        "¿Qué le parece?"
+      ],
+      [
+        "SPEAKER_00",
+        "Me estaría economizando más que nada, si se da cuenta."
+      ],
+      [
+        "SPEAKER_01",
+        "Sí, de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan."
+      ],
+      [
+        "SPEAKER_00",
+        "Así es."
+      ],
+      [
+        "SPEAKER_01",
+        "Y bajar mi mensualidad, pero no me había comunicado y tampoco había acudido a algunos cursos."
+      ],
+      [
+        "SPEAKER_01",
+        "¿Cómo podría continuar con el trámite?"
+      ],
+      [
+        "SPEAKER_01",
+        "¿Tú me podrías apoyar con eso?"
+      ],
+      [
+        "SPEAKER_00",
+        "Claro, sin problema."
+      ],
+      [
+        "SPEAKER_00",
+        "Yo le puedo estar apoyando con su trámite."
+      ]
+    ],
+    "turnos": [
+      {
+        "start": 1.195,
+        "end": 2.175,
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 2.616,
+        "end": 8.858,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 8.958,
+        "end": 11.019,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 11.039,
+        "end": 12.32,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 12.36,
+        "end": 14.601,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 14.621,
+        "end": 20.823,
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 20.883,
+        "end": 21.403,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 21.423,
+        "end": 27.546,
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 28.661,
+        "end": 31.275,
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 31.517,
+        "end": 32.764,
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "start": 33.065,
+        "end": 33.89,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 33.93,
+        "end": 35.901,
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "segundos": 34.62669549999919
+  },
+  "formal.wav": {
+    "texto": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+    "segmentos": [
+      {
+        "start": 0.195,
+        "end": 6.118,
+        "text": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 6.758,
+        "end": 16.903,
+        "text": "Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia.",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 16.963,
+        "end": 21.385,
+        "text": "Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional."
+      ],
+      [
+        "SPEAKER_00",
+        "Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia."
+      ],
+      [
+        "SPEAKER_00",
+        "Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece."
+      ]
+    ],
+    "turnos": [
+      {
+        "start": 0.195,
+        "end": 6.118,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 6.758,
+        "end": 16.903,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 16.963,
+        "end": 21.385,
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "segundos": 17.76926860000094
+  },
+  "informal.wav": {
+    "texto": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más.",
+    "segmentos": [
+      {
+        "start": 0.642,
+        "end": 5.189,
+        "text": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema?",
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 5.79,
+        "end": 7.913,
+        "text": "Porque si no vas a tener que sumar otro problema más.",
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema?"
+      ],
+      [
+        "SPEAKER_00",
+        "Porque si no vas a tener que sumar otro problema más."
+      ]
+    ],
+    "turnos": [
+      {
+        "start": 0.642,
+        "end": 5.189,
+        "speaker": "SPEAKER_00"
+      },
+      {
+        "start": 5.79,
+        "end": 7.913,
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "segundos": 7.982504300001892
+  },
+  "lectura.wav": {
+    "texto": "Las apreciaciones de los espectros fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+    "segmentos": [
+      {
+        "start": 0.8,
+        "end": 12.577,
+        "text": "Las apreciaciones de los espectros fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "Las apreciaciones de los espectros fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo."
+      ]
+    ],
+    "turnos": [
+      {
+        "start": 0.8,
+        "end": 12.577,
+        "speaker": "SPEAKER_00"
+      }
+    ],
+    "segundos": 10.823740499999985
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "call-center-short.wav": {
+    "dialogo": [
+      [
+        "speaker_0",
+        "con tarjeta"
+      ],
+      [
+        "DESCONOCIDO",
+        "ok"
+      ],
+      [
+        "speaker_1",
+        "ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema"
+      ],
+      [
+        "DESCONOCIDO",
+        "que"
+      ],
+      [
+        "speaker_1",
+        "le parece me estaría economizando más que nada si se da cuenta"
+      ],
+      [
+        "DESCONOCIDO",
+        "si"
+      ],
+      [
+        "speaker_0",
+        "de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso?"
+      ],
+      [
+        "speaker_1",
+        "Claro, sin problema yo lo puedo estar apoyando con su trámite."
+      ]
+    ],
+    "texto": "con tarjeta ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema que le parece me estaría economizando más que nada si se da cuenta si de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso? Claro, sin problema yo lo puedo estar apoyando con su trámite.",
+    "turnos": [
+      {
+        "speaker": "speaker_0"
+      },
+      {
+        "speaker": "DESCONOCIDO"
+      },
+      {
+        "speaker": "speaker_1"
+      },
+      {
+        "speaker": "DESCONOCIDO"
+      },
+      {
+        "speaker": "speaker_1"
+      },
+      {
+        "speaker": "DESCONOCIDO"
+      },
+      {
+        "speaker": "speaker_0"
+      },
+      {
+        "speaker": "speaker_1"
+      }
+    ]
+  },
+  "formal.wav": {
+    "dialogo": [
+      [
+        "speaker_0",
+        "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece."
+      ]
+    ],
+    "texto": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+    "turnos": [
+      {
+        "speaker": "speaker_0"
+      }
+    ]
+  },
+  "informal.wav": {
+    "dialogo": [
+      [
+        "speaker_0",
+        "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más."
+      ]
+    ],
+    "texto": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más.",
+    "turnos": [
+      {
+        "speaker": "speaker_0"
+      }
+    ]
+  },
+  "lectura.wav": {
+    "dialogo": [
+      [
+        "DESCONOCIDO",
+        "Las"
+      ],
+      [
+        "speaker_0",
+        "apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo."
+      ]
+    ],
+    "texto": "Las apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+    "turnos": [
+      {
+        "speaker": "DESCONOCIDO"
+      },
+      {
+        "speaker": "speaker_0"
+      }
+    ]
+  }
+}

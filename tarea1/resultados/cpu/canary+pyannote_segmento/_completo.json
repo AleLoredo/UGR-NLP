@@ -1,0 +1,65 @@
+{
+  "call-center-short.wav": {
+    "dialogo": [
+      [
+        "SPEAKER_01",
+        "con tarjeta ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema que le parece me estaría economizando más que nada si se da cuenta si de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso?"
+      ],
+      [
+        "SPEAKER_00",
+        "Claro, sin problema yo lo puedo estar apoyando con su trámite."
+      ]
+    ],
+    "texto": "con tarjeta ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema que le parece me estaría economizando más que nada si se da cuenta si de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso? Claro, sin problema yo lo puedo estar apoyando con su trámite.",
+    "turnos": [
+      {
+        "speaker": "SPEAKER_01"
+      },
+      {
+        "speaker": "SPEAKER_00"
+      }
+    ]
+  },
+  "formal.wav": {
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece."
+      ]
+    ],
+    "texto": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+    "turnos": [
+      {
+        "speaker": "SPEAKER_00"
+      }
+    ]
+  },
+  "informal.wav": {
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más."
+      ]
+    ],
+    "texto": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más.",
+    "turnos": [
+      {
+        "speaker": "SPEAKER_00"
+      }
+    ]
+  },
+  "lectura.wav": {
+    "dialogo": [
+      [
+        "SPEAKER_00",
+        "Las apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo."
+      ]
+    ],
+    "texto": "Las apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+    "turnos": [
+      {
+        "speaker": "SPEAKER_00"
+      }
+    ]
+  }
+}

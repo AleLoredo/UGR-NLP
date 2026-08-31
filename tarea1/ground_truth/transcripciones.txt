@@ -1,0 +1,16 @@
+call-center-short.wav
+SPEAKER_01: eh con tarjeta
+SPEAKER_00: ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema qué le parece estaría economizando más que nada si se da cuenta
+SPEAKER_01: si de hecho yo estaba pensando en llamar porque vi que estaba ya por cumplir mi plan
+SPEAKER_00: así es
+SPEAKER_01: y tener o sea bajar mi mensualidad pero eh no no me había comunicado y tampoco había acudido a alguna sucursal cómo podía cómo podrá continuar con el trámite tú me podríass apoyar con eso
+SPEAKER_00: claro sin problema yo le puedo estar apoyando con su trámite eh
+
+formal.wav
+SPEAKER_00: usted puede discutir con un hombre que esté a su izquierda o a su derecha va a ser una discusión racional lo que es imposible discutir es con un populista porque le contesta con voluntarismo con eslogan con inescrupulosidad con demagogia entonces claro la cosa se hace mucho más ramplona de lo que el pueblo argentino merece
+
+informal.wav
+SPEAKER_00: querés dejar todo el tema el cronograma con ella y vos me contás cuál es el problema porque sino vas a tener que sumar otro problema más
+
+lectura.wav
+SPEAKER_00: las apreciaciones de los espectros fueron que aún cuando se trataba de la cola de un dinosaurio de cortada la muestra ilustra más el plumaje de un adulto que el de un polluelo

@@ -1,0 +1,1616 @@
+{
+  "call-center-short.wav": {
+    "texto": "con tarjeta ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema que le parece me estaría economizando más que nada si se da cuenta si de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso? Claro, sin problema yo lo puedo estar apoyando con su trámite.",
+    "palabras": [
+      {
+        "word": "con",
+        "start_offset": 18,
+        "end_offset": 19,
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "word": "tarjeta",
+        "start_offset": 21,
+        "end_offset": 26,
+        "start": 1.68,
+        "end": 2.08
+      },
+      {
+        "word": "ok",
+        "start_offset": 31,
+        "end_offset": 32,
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "word": "ya",
+        "start_offset": 37,
+        "end_offset": 38,
+        "start": 2.96,
+        "end": 3.04
+      },
+      {
+        "word": "le",
+        "start_offset": 39,
+        "end_offset": 40,
+        "start": 3.12,
+        "end": 3.2
+      },
+      {
+        "word": "quedaría",
+        "start_offset": 41,
+        "end_offset": 46,
+        "start": 3.28,
+        "end": 3.68
+      },
+      {
+        "word": "su",
+        "start_offset": 47,
+        "end_offset": 48,
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "word": "mensualidad",
+        "start_offset": 49,
+        "end_offset": 54,
+        "start": 3.92,
+        "end": 4.32
+      },
+      {
+        "word": "si",
+        "start_offset": 55,
+        "end_offset": 56,
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "word": "usted",
+        "start_offset": 57,
+        "end_offset": 60,
+        "start": 4.56,
+        "end": 4.8
+      },
+      {
+        "word": "así",
+        "start_offset": 61,
+        "end_offset": 62,
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "word": "lo",
+        "start_offset": 63,
+        "end_offset": 64,
+        "start": 5.04,
+        "end": 5.12
+      },
+      {
+        "word": "quiere",
+        "start_offset": 65,
+        "end_offset": 68,
+        "start": 5.2,
+        "end": 5.44
+      },
+      {
+        "word": "de",
+        "start_offset": 71,
+        "end_offset": 72,
+        "start": 5.68,
+        "end": 5.76
+      },
+      {
+        "word": "379",
+        "start_offset": 78,
+        "end_offset": 92,
+        "start": 6.24,
+        "end": 7.36
+      },
+      {
+        "word": "pesos",
+        "start_offset": 94,
+        "end_offset": 97,
+        "start": 7.52,
+        "end": 7.76
+      },
+      {
+        "word": "al",
+        "start_offset": 98,
+        "end_offset": 99,
+        "start": 7.84,
+        "end": 7.92
+      },
+      {
+        "word": "mes",
+        "start_offset": 101,
+        "end_offset": 102,
+        "start": 8.08,
+        "end": 8.16
+      },
+      {
+        "word": "señorita",
+        "start_offset": 104,
+        "end_offset": 110,
+        "start": 8.32,
+        "end": 8.8
+      },
+      {
+        "word": "es",
+        "start_offset": 112,
+        "end_offset": 113,
+        "start": 8.96,
+        "end": 9.04
+      },
+      {
+        "word": "lo",
+        "start_offset": 114,
+        "end_offset": 115,
+        "start": 9.12,
+        "end": 9.2
+      },
+      {
+        "word": "que",
+        "start_offset": 115,
+        "end_offset": 115,
+        "start": 9.2,
+        "end": 9.28
+      },
+      {
+        "word": "pagaría",
+        "start_offset": 116,
+        "end_offset": 121,
+        "start": 9.36,
+        "end": 9.68
+      },
+      {
+        "word": "mes",
+        "start_offset": 122,
+        "end_offset": 123,
+        "start": 9.76,
+        "end": 9.84
+      },
+      {
+        "word": "a",
+        "start_offset": 125,
+        "end_offset": 126,
+        "start": 10.0,
+        "end": 10.08
+      },
+      {
+        "word": "mes",
+        "start_offset": 126,
+        "end_offset": 127,
+        "start": 10.08,
+        "end": 10.16
+      },
+      {
+        "word": "sin",
+        "start_offset": 132,
+        "end_offset": 133,
+        "start": 10.56,
+        "end": 10.64
+      },
+      {
+        "word": "problema",
+        "start_offset": 137,
+        "end_offset": 138,
+        "start": 10.96,
+        "end": 11.04
+      },
+      {
+        "word": "que",
+        "start_offset": 143,
+        "end_offset": 144,
+        "start": 11.44,
+        "end": 11.52
+      },
+      {
+        "word": "le",
+        "start_offset": 146,
+        "end_offset": 147,
+        "start": 11.68,
+        "end": 11.76
+      },
+      {
+        "word": "parece",
+        "start_offset": 148,
+        "end_offset": 149,
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "word": "me",
+        "start_offset": 154,
+        "end_offset": 155,
+        "start": 12.32,
+        "end": 12.4
+      },
+      {
+        "word": "estaría",
+        "start_offset": 156,
+        "end_offset": 159,
+        "start": 12.48,
+        "end": 12.72
+      },
+      {
+        "word": "economizando",
+        "start_offset": 160,
+        "end_offset": 165,
+        "start": 12.8,
+        "end": 13.2
+      },
+      {
+        "word": "más",
+        "start_offset": 167,
+        "end_offset": 168,
+        "start": 13.36,
+        "end": 13.44
+      },
+      {
+        "word": "que",
+        "start_offset": 169,
+        "end_offset": 170,
+        "start": 13.52,
+        "end": 13.6
+      },
+      {
+        "word": "nada",
+        "start_offset": 171,
+        "end_offset": 172,
+        "start": 13.68,
+        "end": 13.76
+      },
+      {
+        "word": "si",
+        "start_offset": 174,
+        "end_offset": 175,
+        "start": 13.92,
+        "end": 14.0
+      },
+      {
+        "word": "se",
+        "start_offset": 176,
+        "end_offset": 177,
+        "start": 14.08,
+        "end": 14.16
+      },
+      {
+        "word": "da",
+        "start_offset": 178,
+        "end_offset": 179,
+        "start": 14.24,
+        "end": 14.32
+      },
+      {
+        "word": "cuenta",
+        "start_offset": 181,
+        "end_offset": 184,
+        "start": 14.48,
+        "end": 14.72
+      },
+      {
+        "word": "si",
+        "start_offset": 198,
+        "end_offset": 199,
+        "start": 15.84,
+        "end": 15.92
+      },
+      {
+        "word": "de",
+        "start_offset": 202,
+        "end_offset": 203,
+        "start": 16.16,
+        "end": 16.24
+      },
+      {
+        "word": "hecho",
+        "start_offset": 203,
+        "end_offset": 204,
+        "start": 16.24,
+        "end": 16.32
+      },
+      {
+        "word": "yo",
+        "start_offset": 206,
+        "end_offset": 206,
+        "start": 16.48,
+        "end": 16.56
+      },
+      {
+        "word": "estaba",
+        "start_offset": 208,
+        "end_offset": 208,
+        "start": 16.64,
+        "end": 16.72
+      },
+      {
+        "word": "pensando",
+        "start_offset": 210,
+        "end_offset": 214,
+        "start": 16.88,
+        "end": 17.12
+      },
+      {
+        "word": "en",
+        "start_offset": 215,
+        "end_offset": 216,
+        "start": 17.2,
+        "end": 17.28
+      },
+      {
+        "word": "llamar",
+        "start_offset": 217,
+        "end_offset": 220,
+        "start": 17.36,
+        "end": 17.6
+      },
+      {
+        "word": "porque",
+        "start_offset": 221,
+        "end_offset": 222,
+        "start": 17.68,
+        "end": 17.76
+      },
+      {
+        "word": "estaba",
+        "start_offset": 230,
+        "end_offset": 231,
+        "start": 18.4,
+        "end": 18.48
+      },
+      {
+        "word": "ya",
+        "start_offset": 235,
+        "end_offset": 237,
+        "start": 18.88,
+        "end": 18.96
+      },
+      {
+        "word": "por",
+        "start_offset": 239,
+        "end_offset": 240,
+        "start": 19.12,
+        "end": 19.2
+      },
+      {
+        "word": "concluir",
+        "start_offset": 243,
+        "end_offset": 248,
+        "start": 19.44,
+        "end": 19.84
+      },
+      {
+        "word": "mi",
+        "start_offset": 255,
+        "end_offset": 256,
+        "start": 20.4,
+        "end": 20.48
+      },
+      {
+        "word": "plan",
+        "start_offset": 257,
+        "end_offset": 258,
+        "start": 20.56,
+        "end": 20.64
+      },
+      {
+        "word": "así",
+        "start_offset": 265,
+        "end_offset": 266,
+        "start": 21.2,
+        "end": 21.28
+      },
+      {
+        "word": "que",
+        "start_offset": 268,
+        "end_offset": 269,
+        "start": 21.44,
+        "end": 21.52
+      },
+      {
+        "word": "tener",
+        "start_offset": 275,
+        "end_offset": 276,
+        "start": 22.0,
+        "end": 22.08
+      },
+      {
+        "word": "o",
+        "start_offset": 279,
+        "end_offset": 280,
+        "start": 22.32,
+        "end": 22.4
+      },
+      {
+        "word": "sea",
+        "start_offset": 280,
+        "end_offset": 281,
+        "start": 22.4,
+        "end": 22.48
+      },
+      {
+        "word": "bajar",
+        "start_offset": 283,
+        "end_offset": 286,
+        "start": 22.64,
+        "end": 22.88
+      },
+      {
+        "word": "mi",
+        "start_offset": 288,
+        "end_offset": 289,
+        "start": 23.04,
+        "end": 23.12
+      },
+      {
+        "word": "mensualidad",
+        "start_offset": 290,
+        "end_offset": 296,
+        "start": 23.2,
+        "end": 23.68
+      },
+      {
+        "word": "pero",
+        "start_offset": 300,
+        "end_offset": 301,
+        "start": 24.0,
+        "end": 24.08
+      },
+      {
+        "word": "no",
+        "start_offset": 305,
+        "end_offset": 306,
+        "start": 24.4,
+        "end": 24.48
+      },
+      {
+        "word": "me",
+        "start_offset": 310,
+        "end_offset": 311,
+        "start": 24.8,
+        "end": 24.88
+      },
+      {
+        "word": "había",
+        "start_offset": 314,
+        "end_offset": 315,
+        "start": 25.12,
+        "end": 25.2
+      },
+      {
+        "word": "comunicado",
+        "start_offset": 316,
+        "end_offset": 321,
+        "start": 25.28,
+        "end": 25.68
+      },
+      {
+        "word": "y",
+        "start_offset": 322,
+        "end_offset": 323,
+        "start": 25.76,
+        "end": 25.84
+      },
+      {
+        "word": "tampoco",
+        "start_offset": 324,
+        "end_offset": 327,
+        "start": 25.92,
+        "end": 26.16
+      },
+      {
+        "word": "había",
+        "start_offset": 329,
+        "end_offset": 330,
+        "start": 26.32,
+        "end": 26.4
+      },
+      {
+        "word": "acudido",
+        "start_offset": 330,
+        "end_offset": 335,
+        "start": 26.4,
+        "end": 26.8
+      },
+      {
+        "word": "a",
+        "start_offset": 335,
+        "end_offset": 336,
+        "start": 26.8,
+        "end": 26.88
+      },
+      {
+        "word": "alguna",
+        "start_offset": 336,
+        "end_offset": 338,
+        "start": 26.88,
+        "end": 27.04
+      },
+      {
+        "word": "sucursal",
+        "start_offset": 339,
+        "end_offset": 345,
+        "start": 27.12,
+        "end": 27.6
+      },
+      {
+        "word": "¿Cómo",
+        "start_offset": 369,
+        "end_offset": 372,
+        "start": 29.52,
+        "end": 29.76
+      },
+      {
+        "word": "podría",
+        "start_offset": 373,
+        "end_offset": 374,
+        "start": 29.84,
+        "end": 29.92
+      },
+      {
+        "word": "continuar",
+        "start_offset": 377,
+        "end_offset": 381,
+        "start": 30.16,
+        "end": 30.48
+      },
+      {
+        "word": "con",
+        "start_offset": 382,
+        "end_offset": 383,
+        "start": 30.56,
+        "end": 30.64
+      },
+      {
+        "word": "el",
+        "start_offset": 384,
+        "end_offset": 385,
+        "start": 30.72,
+        "end": 30.8
+      },
+      {
+        "word": "trámite?",
+        "start_offset": 386,
+        "end_offset": 390,
+        "start": 30.88,
+        "end": 31.2
+      },
+      {
+        "word": "¿Tú",
+        "start_offset": 391,
+        "end_offset": 395,
+        "start": 31.28,
+        "end": 31.6
+      },
+      {
+        "word": "podrías",
+        "start_offset": 397,
+        "end_offset": 400,
+        "start": 31.76,
+        "end": 32.0
+      },
+      {
+        "word": "apoyar",
+        "start_offset": 402,
+        "end_offset": 405,
+        "start": 32.16,
+        "end": 32.4
+      },
+      {
+        "word": "con",
+        "start_offset": 406,
+        "end_offset": 407,
+        "start": 32.48,
+        "end": 32.56
+      },
+      {
+        "word": "eso?",
+        "start_offset": 408,
+        "end_offset": 409,
+        "start": 32.64,
+        "end": 32.72
+      },
+      {
+        "word": "Claro,",
+        "start_offset": 413,
+        "end_offset": 415,
+        "start": 33.04,
+        "end": 33.2
+      },
+      {
+        "word": "sin",
+        "start_offset": 417,
+        "end_offset": 419,
+        "start": 33.44,
+        "end": 33.52
+      },
+      {
+        "word": "problema",
+        "start_offset": 421,
+        "end_offset": 421,
+        "start": 33.68,
+        "end": 33.76
+      },
+      {
+        "word": "yo",
+        "start_offset": 424,
+        "end_offset": 425,
+        "start": 33.92,
+        "end": 34.0
+      },
+      {
+        "word": "lo",
+        "start_offset": 425,
+        "end_offset": 427,
+        "start": 34.08,
+        "end": 34.16
+      },
+      {
+        "word": "puedo",
+        "start_offset": 427,
+        "end_offset": 429,
+        "start": 34.16,
+        "end": 34.32
+      },
+      {
+        "word": "estar",
+        "start_offset": 431,
+        "end_offset": 432,
+        "start": 34.48,
+        "end": 34.56
+      },
+      {
+        "word": "apoyando",
+        "start_offset": 434,
+        "end_offset": 438,
+        "start": 34.72,
+        "end": 35.04
+      },
+      {
+        "word": "con",
+        "start_offset": 438,
+        "end_offset": 440,
+        "start": 35.12,
+        "end": 35.2
+      },
+      {
+        "word": "su",
+        "start_offset": 440,
+        "end_offset": 441,
+        "start": 35.2,
+        "end": 35.28
+      },
+      {
+        "word": "trámite.",
+        "start_offset": 442,
+        "end_offset": 446,
+        "start": 35.36,
+        "end": 35.68
+      }
+    ],
+    "segmentos": [
+      {
+        "segment": "con tarjeta ok ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema que le parece me estaría economizando más que nada si se da cuenta si de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite?",
+        "start_offset": 18,
+        "end_offset": 390,
+        "start": 1.44,
+        "end": 31.2
+      },
+      {
+        "segment": "¿Tú podrías apoyar con eso?",
+        "start_offset": 391,
+        "end_offset": 409,
+        "start": 31.28,
+        "end": 32.72
+      },
+      {
+        "segment": "Claro, sin problema yo lo puedo estar apoyando con su trámite.",
+        "start_offset": 413,
+        "end_offset": 446,
+        "start": 33.04,
+        "end": 35.68
+      }
+    ],
+    "segundos": 15.87292570000136
+  },
+  "formal.wav": {
+    "texto": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+    "palabras": [
+      {
+        "word": "Usted",
+        "start_offset": 2,
+        "end_offset": 6,
+        "start": 0.16,
+        "end": 0.48
+      },
+      {
+        "word": "puede",
+        "start_offset": 6,
+        "end_offset": 7,
+        "start": 0.48,
+        "end": 0.56
+      },
+      {
+        "word": "discutir",
+        "start_offset": 10,
+        "end_offset": 14,
+        "start": 0.8,
+        "end": 1.12
+      },
+      {
+        "word": "con",
+        "start_offset": 15,
+        "end_offset": 16,
+        "start": 1.2,
+        "end": 1.28
+      },
+      {
+        "word": "un",
+        "start_offset": 16,
+        "end_offset": 17,
+        "start": 1.28,
+        "end": 1.36
+      },
+      {
+        "word": "hombre",
+        "start_offset": 18,
+        "end_offset": 19,
+        "start": 1.44,
+        "end": 1.52
+      },
+      {
+        "word": "que",
+        "start_offset": 22,
+        "end_offset": 23,
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "word": "esté",
+        "start_offset": 23,
+        "end_offset": 25,
+        "start": 1.84,
+        "end": 2.0
+      },
+      {
+        "word": "a",
+        "start_offset": 31,
+        "end_offset": 32,
+        "start": 2.48,
+        "end": 2.56
+      },
+      {
+        "word": "su",
+        "start_offset": 33,
+        "end_offset": 34,
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "word": "izquierda",
+        "start_offset": 35,
+        "end_offset": 40,
+        "start": 2.8,
+        "end": 3.2
+      },
+      {
+        "word": "o",
+        "start_offset": 41,
+        "end_offset": 42,
+        "start": 3.28,
+        "end": 3.36
+      },
+      {
+        "word": "a",
+        "start_offset": 43,
+        "end_offset": 44,
+        "start": 3.44,
+        "end": 3.52
+      },
+      {
+        "word": "su",
+        "start_offset": 44,
+        "end_offset": 45,
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "word": "derecha,",
+        "start_offset": 46,
+        "end_offset": 50,
+        "start": 3.68,
+        "end": 4.0
+      },
+      {
+        "word": "va",
+        "start_offset": 52,
+        "end_offset": 53,
+        "start": 4.16,
+        "end": 4.24
+      },
+      {
+        "word": "a",
+        "start_offset": 53,
+        "end_offset": 55,
+        "start": 4.24,
+        "end": 4.4
+      },
+      {
+        "word": "ser",
+        "start_offset": 55,
+        "end_offset": 56,
+        "start": 4.4,
+        "end": 4.48
+      },
+      {
+        "word": "una",
+        "start_offset": 57,
+        "end_offset": 58,
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "word": "discusión",
+        "start_offset": 60,
+        "end_offset": 65,
+        "start": 4.8,
+        "end": 5.2
+      },
+      {
+        "word": "racional.",
+        "start_offset": 70,
+        "end_offset": 74,
+        "start": 5.6,
+        "end": 5.92
+      },
+      {
+        "word": "Lo",
+        "start_offset": 84,
+        "end_offset": 85,
+        "start": 6.72,
+        "end": 6.8
+      },
+      {
+        "word": "que",
+        "start_offset": 86,
+        "end_offset": 87,
+        "start": 6.88,
+        "end": 6.96
+      },
+      {
+        "word": "es",
+        "start_offset": 88,
+        "end_offset": 89,
+        "start": 7.04,
+        "end": 7.12
+      },
+      {
+        "word": "imposible",
+        "start_offset": 95,
+        "end_offset": 101,
+        "start": 7.6,
+        "end": 8.08
+      },
+      {
+        "word": "discutir",
+        "start_offset": 103,
+        "end_offset": 107,
+        "start": 8.24,
+        "end": 8.56
+      },
+      {
+        "word": "es",
+        "start_offset": 109,
+        "end_offset": 110,
+        "start": 8.72,
+        "end": 8.8
+      },
+      {
+        "word": "con",
+        "start_offset": 112,
+        "end_offset": 113,
+        "start": 8.96,
+        "end": 9.04
+      },
+      {
+        "word": "un",
+        "start_offset": 114,
+        "end_offset": 115,
+        "start": 9.12,
+        "end": 9.2
+      },
+      {
+        "word": "populista,",
+        "start_offset": 116,
+        "end_offset": 122,
+        "start": 9.36,
+        "end": 9.76
+      },
+      {
+        "word": "porque",
+        "start_offset": 131,
+        "end_offset": 132,
+        "start": 10.48,
+        "end": 10.56
+      },
+      {
+        "word": "le",
+        "start_offset": 134,
+        "end_offset": 135,
+        "start": 10.72,
+        "end": 10.8
+      },
+      {
+        "word": "contesta",
+        "start_offset": 136,
+        "end_offset": 141,
+        "start": 10.88,
+        "end": 11.28
+      },
+      {
+        "word": "con",
+        "start_offset": 143,
+        "end_offset": 144,
+        "start": 11.44,
+        "end": 11.52
+      },
+      {
+        "word": "voluntarismo,",
+        "start_offset": 146,
+        "end_offset": 153,
+        "start": 11.68,
+        "end": 12.24
+      },
+      {
+        "word": "con",
+        "start_offset": 157,
+        "end_offset": 158,
+        "start": 12.56,
+        "end": 12.64
+      },
+      {
+        "word": "eslogan,",
+        "start_offset": 160,
+        "end_offset": 166,
+        "start": 12.8,
+        "end": 13.28
+      },
+      {
+        "word": "con",
+        "start_offset": 169,
+        "end_offset": 170,
+        "start": 13.52,
+        "end": 13.6
+      },
+      {
+        "word": "inescrupulosidad,",
+        "start_offset": 172,
+        "end_offset": 186,
+        "start": 13.76,
+        "end": 14.88
+      },
+      {
+        "word": "con",
+        "start_offset": 197,
+        "end_offset": 198,
+        "start": 15.76,
+        "end": 15.84
+      },
+      {
+        "word": "demagogia.",
+        "start_offset": 202,
+        "end_offset": 210,
+        "start": 16.16,
+        "end": 16.8
+      },
+      {
+        "word": "Entonces,",
+        "start_offset": 212,
+        "end_offset": 214,
+        "start": 17.04,
+        "end": 17.12
+      },
+      {
+        "word": "claro,",
+        "start_offset": 219,
+        "end_offset": 220,
+        "start": 17.52,
+        "end": 17.6
+      },
+      {
+        "word": "la",
+        "start_offset": 223,
+        "end_offset": 224,
+        "start": 17.84,
+        "end": 17.92
+      },
+      {
+        "word": "cosa",
+        "start_offset": 224,
+        "end_offset": 225,
+        "start": 17.92,
+        "end": 18.0
+      },
+      {
+        "word": "se",
+        "start_offset": 228,
+        "end_offset": 229,
+        "start": 18.24,
+        "end": 18.32
+      },
+      {
+        "word": "hace",
+        "start_offset": 231,
+        "end_offset": 231,
+        "start": 18.48,
+        "end": 18.56
+      },
+      {
+        "word": "mucho",
+        "start_offset": 233,
+        "end_offset": 235,
+        "start": 18.72,
+        "end": 18.8
+      },
+      {
+        "word": "más",
+        "start_offset": 237,
+        "end_offset": 237,
+        "start": 18.96,
+        "end": 19.04
+      },
+      {
+        "word": "ramplona",
+        "start_offset": 239,
+        "end_offset": 245,
+        "start": 19.12,
+        "end": 19.6
+      },
+      {
+        "word": "de",
+        "start_offset": 248,
+        "end_offset": 249,
+        "start": 19.84,
+        "end": 19.92
+      },
+      {
+        "word": "lo",
+        "start_offset": 250,
+        "end_offset": 251,
+        "start": 20.0,
+        "end": 20.08
+      },
+      {
+        "word": "que",
+        "start_offset": 251,
+        "end_offset": 252,
+        "start": 20.08,
+        "end": 20.16
+      },
+      {
+        "word": "el",
+        "start_offset": 252,
+        "end_offset": 253,
+        "start": 20.16,
+        "end": 20.24
+      },
+      {
+        "word": "pueblo",
+        "start_offset": 254,
+        "end_offset": 258,
+        "start": 20.32,
+        "end": 20.64
+      },
+      {
+        "word": "argentino",
+        "start_offset": 258,
+        "end_offset": 263,
+        "start": 20.64,
+        "end": 21.04
+      },
+      {
+        "word": "merece.",
+        "start_offset": 264,
+        "end_offset": 268,
+        "start": 21.12,
+        "end": 21.44
+      }
+    ],
+    "segmentos": [
+      {
+        "segment": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional.",
+        "start_offset": 2,
+        "end_offset": 74,
+        "start": 0.16,
+        "end": 5.92
+      },
+      {
+        "segment": "Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia.",
+        "start_offset": 84,
+        "end_offset": 210,
+        "start": 6.72,
+        "end": 16.8
+      },
+      {
+        "segment": "Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
+        "start_offset": 212,
+        "end_offset": 268,
+        "start": 17.04,
+        "end": 21.44
+      }
+    ],
+    "segundos": 8.180202699997608
+  },
+  "informal.wav": {
+    "texto": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más.",
+    "palabras": [
+      {
+        "word": "¿Querés",
+        "start_offset": 6,
+        "end_offset": 11,
+        "start": 0.48,
+        "end": 0.88
+      },
+      {
+        "word": "dejar",
+        "start_offset": 13,
+        "end_offset": 17,
+        "start": 1.04,
+        "end": 1.36
+      },
+      {
+        "word": "todo",
+        "start_offset": 19,
+        "end_offset": 20,
+        "start": 1.52,
+        "end": 1.6
+      },
+      {
+        "word": "el",
+        "start_offset": 24,
+        "end_offset": 25,
+        "start": 1.92,
+        "end": 2.0
+      },
+      {
+        "word": "tema,",
+        "start_offset": 27,
+        "end_offset": 28,
+        "start": 2.16,
+        "end": 2.24
+      },
+      {
+        "word": "el",
+        "start_offset": 33,
+        "end_offset": 34,
+        "start": 2.64,
+        "end": 2.72
+      },
+      {
+        "word": "cronograma",
+        "start_offset": 35,
+        "end_offset": 41,
+        "start": 2.8,
+        "end": 3.28
+      },
+      {
+        "word": "con",
+        "start_offset": 42,
+        "end_offset": 43,
+        "start": 3.36,
+        "end": 3.44
+      },
+      {
+        "word": "ella",
+        "start_offset": 44,
+        "end_offset": 45,
+        "start": 3.52,
+        "end": 3.6
+      },
+      {
+        "word": "y",
+        "start_offset": 47,
+        "end_offset": 48,
+        "start": 3.76,
+        "end": 3.84
+      },
+      {
+        "word": "vos",
+        "start_offset": 48,
+        "end_offset": 49,
+        "start": 3.84,
+        "end": 3.92
+      },
+      {
+        "word": "me",
+        "start_offset": 50,
+        "end_offset": 51,
+        "start": 4.0,
+        "end": 4.08
+      },
+      {
+        "word": "contás",
+        "start_offset": 52,
+        "end_offset": 55,
+        "start": 4.16,
+        "end": 4.4
+      },
+      {
+        "word": "cuál",
+        "start_offset": 56,
+        "end_offset": 58,
+        "start": 4.48,
+        "end": 4.72
+      },
+      {
+        "word": "es",
+        "start_offset": 58,
+        "end_offset": 60,
+        "start": 4.72,
+        "end": 4.8
+      },
+      {
+        "word": "el",
+        "start_offset": 61,
+        "end_offset": 62,
+        "start": 4.88,
+        "end": 4.96
+      },
+      {
+        "word": "problema?",
+        "start_offset": 64,
+        "end_offset": 65,
+        "start": 5.12,
+        "end": 5.2
+      },
+      {
+        "word": "Porque",
+        "start_offset": 70,
+        "end_offset": 71,
+        "start": 5.6,
+        "end": 5.68
+      },
+      {
+        "word": "si",
+        "start_offset": 73,
+        "end_offset": 74,
+        "start": 5.84,
+        "end": 5.92
+      },
+      {
+        "word": "no",
+        "start_offset": 75,
+        "end_offset": 76,
+        "start": 6.0,
+        "end": 6.08
+      },
+      {
+        "word": "vas",
+        "start_offset": 77,
+        "end_offset": 78,
+        "start": 6.16,
+        "end": 6.24
+      },
+      {
+        "word": "a",
+        "start_offset": 79,
+        "end_offset": 81,
+        "start": 6.32,
+        "end": 6.48
+      },
+      {
+        "word": "tener",
+        "start_offset": 81,
+        "end_offset": 82,
+        "start": 6.48,
+        "end": 6.56
+      },
+      {
+        "word": "que",
+        "start_offset": 84,
+        "end_offset": 85,
+        "start": 6.72,
+        "end": 6.8
+      },
+      {
+        "word": "sumar",
+        "start_offset": 87,
+        "end_offset": 90,
+        "start": 6.96,
+        "end": 7.2
+      },
+      {
+        "word": "otro",
+        "start_offset": 93,
+        "end_offset": 94,
+        "start": 7.44,
+        "end": 7.52
+      },
+      {
+        "word": "problema",
+        "start_offset": 96,
+        "end_offset": 97,
+        "start": 7.68,
+        "end": 7.76
+      },
+      {
+        "word": "más.",
+        "start_offset": 98,
+        "end_offset": 99,
+        "start": 7.84,
+        "end": 7.92
+      }
+    ],
+    "segmentos": [
+      {
+        "segment": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema?",
+        "start_offset": 6,
+        "end_offset": 65,
+        "start": 0.48,
+        "end": 5.2
+      },
+      {
+        "segment": "Porque si no vas a tener que sumar otro problema más.",
+        "start_offset": 70,
+        "end_offset": 99,
+        "start": 5.6,
+        "end": 7.92
+      }
+    ],
+    "segundos": 2.6823530000001483
+  },
+  "lectura.wav": {
+    "texto": "Las apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+    "palabras": [
+      {
+        "word": "Las",
+        "start_offset": 9,
+        "end_offset": 10,
+        "start": 0.72,
+        "end": 0.8
+      },
+      {
+        "word": "apreciaciones",
+        "start_offset": 12,
+        "end_offset": 19,
+        "start": 0.96,
+        "end": 1.52
+      },
+      {
+        "word": "de",
+        "start_offset": 20,
+        "end_offset": 21,
+        "start": 1.6,
+        "end": 1.68
+      },
+      {
+        "word": "los",
+        "start_offset": 22,
+        "end_offset": 23,
+        "start": 1.76,
+        "end": 1.84
+      },
+      {
+        "word": "espectadores",
+        "start_offset": 24,
+        "end_offset": 28,
+        "start": 1.92,
+        "end": 2.32
+      },
+      {
+        "word": "fueron",
+        "start_offset": 32,
+        "end_offset": 35,
+        "start": 2.56,
+        "end": 2.8
+      },
+      {
+        "word": "que,",
+        "start_offset": 36,
+        "end_offset": 37,
+        "start": 2.88,
+        "end": 2.96
+      },
+      {
+        "word": "aun",
+        "start_offset": 50,
+        "end_offset": 53,
+        "start": 4.0,
+        "end": 4.24
+      },
+      {
+        "word": "cuando",
+        "start_offset": 54,
+        "end_offset": 55,
+        "start": 4.32,
+        "end": 4.4
+      },
+      {
+        "word": "se",
+        "start_offset": 57,
+        "end_offset": 58,
+        "start": 4.64,
+        "end": 4.72
+      },
+      {
+        "word": "trataba",
+        "start_offset": 60,
+        "end_offset": 63,
+        "start": 4.8,
+        "end": 5.04
+      },
+      {
+        "word": "de",
+        "start_offset": 64,
+        "end_offset": 65,
+        "start": 5.12,
+        "end": 5.2
+      },
+      {
+        "word": "la",
+        "start_offset": 65,
+        "end_offset": 66,
+        "start": 5.2,
+        "end": 5.28
+      },
+      {
+        "word": "cola",
+        "start_offset": 67,
+        "end_offset": 70,
+        "start": 5.36,
+        "end": 5.6
+      },
+      {
+        "word": "de",
+        "start_offset": 70,
+        "end_offset": 71,
+        "start": 5.6,
+        "end": 5.68
+      },
+      {
+        "word": "un",
+        "start_offset": 72,
+        "end_offset": 73,
+        "start": 5.76,
+        "end": 5.84
+      },
+      {
+        "word": "dinosaurio",
+        "start_offset": 73,
+        "end_offset": 80,
+        "start": 5.84,
+        "end": 6.4
+      },
+      {
+        "word": "de",
+        "start_offset": 81,
+        "end_offset": 82,
+        "start": 6.48,
+        "end": 6.56
+      },
+      {
+        "word": "corta",
+        "start_offset": 83,
+        "end_offset": 85,
+        "start": 6.64,
+        "end": 6.8
+      },
+      {
+        "word": "edad,",
+        "start_offset": 86,
+        "end_offset": 88,
+        "start": 6.88,
+        "end": 7.04
+      },
+      {
+        "word": "la",
+        "start_offset": 97,
+        "end_offset": 98,
+        "start": 7.76,
+        "end": 7.84
+      },
+      {
+        "word": "muestra",
+        "start_offset": 99,
+        "end_offset": 103,
+        "start": 7.92,
+        "end": 8.24
+      },
+      {
+        "word": "ilustra",
+        "start_offset": 106,
+        "end_offset": 111,
+        "start": 8.48,
+        "end": 8.88
+      },
+      {
+        "word": "más",
+        "start_offset": 115,
+        "end_offset": 115,
+        "start": 9.2,
+        "end": 9.28
+      },
+      {
+        "word": "el",
+        "start_offset": 118,
+        "end_offset": 120,
+        "start": 9.52,
+        "end": 9.6
+      },
+      {
+        "word": "plumaje",
+        "start_offset": 121,
+        "end_offset": 126,
+        "start": 9.68,
+        "end": 10.08
+      },
+      {
+        "word": "de",
+        "start_offset": 128,
+        "end_offset": 129,
+        "start": 10.24,
+        "end": 10.32
+      },
+      {
+        "word": "un",
+        "start_offset": 130,
+        "end_offset": 131,
+        "start": 10.4,
+        "end": 10.48
+      },
+      {
+        "word": "adulto",
+        "start_offset": 132,
+        "end_offset": 136,
+        "start": 10.56,
+        "end": 10.88
+      },
+      {
+        "word": "que",
+        "start_offset": 138,
+        "end_offset": 139,
+        "start": 11.04,
+        "end": 11.12
+      },
+      {
+        "word": "el",
+        "start_offset": 139,
+        "end_offset": 140,
+        "start": 11.12,
+        "end": 11.2
+      },
+      {
+        "word": "de",
+        "start_offset": 141,
+        "end_offset": 142,
+        "start": 11.28,
+        "end": 11.36
+      },
+      {
+        "word": "un",
+        "start_offset": 148,
+        "end_offset": 149,
+        "start": 11.84,
+        "end": 11.92
+      },
+      {
+        "word": "polluelo.",
+        "start_offset": 151,
+        "end_offset": 158,
+        "start": 12.08,
+        "end": 12.64
+      }
+    ],
+    "segmentos": [
+      {
+        "segment": "Las apreciaciones de los espectadores fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
+        "start_offset": 9,
+        "end_offset": 158,
+        "start": 0.72,
+        "end": 12.64
+      }
+    ],
+    "segundos": 4.4167870999990555
+  }
+}

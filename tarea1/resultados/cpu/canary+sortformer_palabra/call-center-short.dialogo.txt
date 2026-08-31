@@ -1,0 +1,8 @@
+speaker_0: con tarjeta
+DESCONOCIDO: ok
+speaker_1: ya le quedaría su mensualidad si usted así lo quiere de 379 pesos al mes señorita es lo que pagaría mes a mes sin problema
+DESCONOCIDO: que
+speaker_1: le parece me estaría economizando más que nada si se da cuenta
+DESCONOCIDO: si
+speaker_0: de hecho yo estaba pensando en llamar porque estaba ya por concluir mi plan así que tener o sea bajar mi mensualidad pero no me había comunicado y tampoco había acudido a alguna sucursal ¿Cómo podría continuar con el trámite? ¿Tú podrías apoyar con eso?
+speaker_1: Claro, sin problema yo lo puedo estar apoyando con su trámite.
