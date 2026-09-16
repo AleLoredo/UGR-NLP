@@ -1,0 +1,170 @@
+[
+  {
+    "modelo": "whisper",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 36.937,
+    "rtfx": 1.0
+  },
+  {
+    "modelo": "whisper",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 18.714,
+    "rtfx": 1.2
+  },
+  {
+    "modelo": "whisper",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 11.489,
+    "rtfx": 0.7
+  },
+  {
+    "modelo": "whisper",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 13.321,
+    "rtfx": 1.0
+  },
+  {
+    "modelo": "whisperx",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 44.691,
+    "rtfx": 0.8
+  },
+  {
+    "modelo": "whisperx",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 22.852,
+    "rtfx": 1.0
+  },
+  {
+    "modelo": "whisperx",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 10.038,
+    "rtfx": 0.8
+  },
+  {
+    "modelo": "whisperx",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 13.748,
+    "rtfx": 1.0
+  },
+  {
+    "modelo": "wav2vec2",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 7.755,
+    "rtfx": 4.6
+  },
+  {
+    "modelo": "wav2vec2",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 4.07,
+    "rtfx": 5.3
+  },
+  {
+    "modelo": "wav2vec2",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 1.526,
+    "rtfx": 5.4
+  },
+  {
+    "modelo": "wav2vec2",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 2.599,
+    "rtfx": 5.4
+  },
+  {
+    "modelo": "canary",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 23.433,
+    "rtfx": 1.5
+  },
+  {
+    "modelo": "canary",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 11.488,
+    "rtfx": 1.9
+  },
+  {
+    "modelo": "canary",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 3.643,
+    "rtfx": 2.2
+  },
+  {
+    "modelo": "canary",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 6.102,
+    "rtfx": 2.3
+  },
+  {
+    "modelo": "pyannote",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 17.803,
+    "rtfx": 2.0
+  },
+  {
+    "modelo": "pyannote",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 8.32,
+    "rtfx": 2.6
+  },
+  {
+    "modelo": "pyannote",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 0.72,
+    "rtfx": 11.4
+  },
+  {
+    "modelo": "pyannote",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 3.187,
+    "rtfx": 4.4
+  },
+  {
+    "modelo": "sortformer",
+    "audio": "call-center-short.wav",
+    "duracion_audio_s": 36.01,
+    "tiempo_inferencia_s": 1.167,
+    "rtfx": 30.9
+  },
+  {
+    "modelo": "sortformer",
+    "audio": "formal.wav",
+    "duracion_audio_s": 21.73,
+    "tiempo_inferencia_s": 0.555,
+    "rtfx": 39.2
+  },
+  {
+    "modelo": "sortformer",
+    "audio": "informal.wav",
+    "duracion_audio_s": 8.19,
+    "tiempo_inferencia_s": 0.247,
+    "rtfx": 33.1
+  },
+  {
+    "modelo": "sortformer",
+    "audio": "lectura.wav",
+    "duracion_audio_s": 13.92,
+    "tiempo_inferencia_s": 0.362,
+    "rtfx": 38.5
+  }
+]

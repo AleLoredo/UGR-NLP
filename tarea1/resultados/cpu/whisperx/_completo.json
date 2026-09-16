@@ -187,7 +187,7 @@
         "speaker": "SPEAKER_00"
       }
     ],
-    "segundos": 34.62669549999919
+    "segundos": 44.69129049999992
   },
   "formal.wav": {
     "texto": "Usted puede discutir con un hombre que esté a su izquierda o a su derecha, va a ser una discusión racional. Lo que es imposible discutir es con un populista, porque le contesta con voluntarismo, con eslogan, con inescrupulosidad, con demagogia. Entonces, claro, la cosa se hace mucho más ramplona de lo que el pueblo argentino merece.",
@@ -242,7 +242,7 @@
         "speaker": "SPEAKER_00"
       }
     ],
-    "segundos": 17.76926860000094
+    "segundos": 22.85205999999971
   },
   "informal.wav": {
     "texto": "¿Querés dejar todo el tema, el cronograma con ella y vos me contás cuál es el problema? Porque si no vas a tener que sumar otro problema más.",
@@ -282,7 +282,7 @@
         "speaker": "SPEAKER_00"
       }
     ],
-    "segundos": 7.982504300001892
+    "segundos": 10.03800880000017
   },
   "lectura.wav": {
     "texto": "Las apreciaciones de los espectros fueron que, aun cuando se trataba de la cola de un dinosaurio de corta edad, la muestra ilustra más el plumaje de un adulto que el de un polluelo.",
@@ -307,6 +307,6 @@
         "speaker": "SPEAKER_00"
       }
     ],
-    "segundos": 10.823740499999985
+    "segundos": 13.747811199999887
   }
 }

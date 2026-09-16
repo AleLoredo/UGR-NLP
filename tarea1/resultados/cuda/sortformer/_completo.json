@@ -42,7 +42,7 @@
         "speaker": "speaker_1"
       }
     ],
-    "segundos": 0.30143820000012056
+    "segundos": 0.3445576999997684
   },
   "formal.wav": {
     "turnos": [
@@ -52,7 +52,7 @@
         "speaker": "speaker_0"
       }
     ],
-    "segundos": 0.15270410000084667
+    "segundos": 0.1487741000000824
   },
   "informal.wav": {
     "turnos": [
@@ -67,7 +67,7 @@
         "speaker": "speaker_0"
       }
     ],
-    "segundos": 0.11253329999817652
+    "segundos": 0.11788279999973383
   },
   "lectura.wav": {
     "turnos": [
@@ -92,6 +92,6 @@
         "speaker": "speaker_0"
       }
     ],
-    "segundos": 0.12828120000267518
+    "segundos": 0.13480660000004718
   }
 }
