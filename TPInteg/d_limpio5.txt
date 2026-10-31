@@ -77,7 +77,7 @@ A RAJA CINCHA: (pop.) Comer o beber hasta el hartazgo // correr a caballo a toda
 A RAJA TABLA: (pop.) Cueste lo que cueste; a todo trance; // mantener una posición a cualquier precio.
 A ROLETE: (pop.) Mucho; en cantidad; con profusión.
 A SANGRE FRIA: (pop.) Con cálculo y premeditación // con serenidad.
-A SANGRE Y FUEGO: (pop.) Con todo rigor; sin dar cuartel; con violencia: sin miramiento alguno.
+A SANGRE Y FUEGO: (pop.) Con todo rigor; sin dar cuartel; con violencia; sin miramiento alguno.
 ¿A SANTO DE QUÉ?: (pop.) ¿Con qué motivo?; ¿Por qué causa?, ¿Con qué pretexto?
 A SEGURO LO LLEVARON PRESO: (pop.) Alusión a la conveniencia de tomar precauciones o recaudos.
 A TANTO POR BARBA: (pop.) A tanto por persona.
@@ -119,11 +119,11 @@ ABLANDE: (lunf.) Golpiza // soborno // (pop.) rodaje de un automóvil con motor 
 ABOCADO: (lunf.) Admirado (JFP.) // individuo de genio ligero, nervioso y que no toma precauciones en lo que debe efectuar, por lo que sufre las consecuencias de su ligereza (LCV.), irreflexivo, precipitado // individuo que experimenta acentuado entusiasmo por algo (JFP.).
 ABOCADOR: (lunf.) Dicharachero (JFP.) // engañador (JFP.); sugestionador (JFP.).
 ABOCAR: (lunf.) Precipitar (LCV.); hacer algo antes de tiempo (LCV.); anticipar los acontecimientos (REV.P.) // entusiasmar (JFP.); sugestionar (JFP.).
-ABOCARSE: (lunf.) Precipitarse (LCV.) // encontrarse con una persona sin pensarlo (LCV.): aceptar lo que se propone sin averiguar bien las causas (LCV.) // entusiasmarse con exceso (JFP.).
+ABOCARSE: (lunf.) Precipitarse (LCV.) // encontrarse con una persona sin pensarlo (LCV.); aceptar lo que se propone sin averiguar bien las causas (LCV.) // entusiasmarse con exceso (JFP.).
 ABODOCADO/DA: (pop.) Persona de cortos alcances; estúpido; tonto; torpe; lelo.
 ABOGADO DEL DIABLO: (pop.) Contradictor.
 ABOLADO: (lunf.) Atolondrado.
-ABOLENGO: (delinc.) Categoría de un delincuente: antecedentes judiciales y policiales del mismo; historial delictivo.
+ABOLENGO: (delinc.) Categoría de un delincuente; antecedentes judiciales y policiales del mismo; historial delictivo.
 ABOLLADO/DA: (lunf.) Chato (LCV.) // acobardado, desanimado.
 ABOLLAR: (lunf.) Herir, matar.
 ABOMBADO/DA: (pop.) Aturdido, atontado, atolondrado, mareado // imbécil, tonto, bobo, torpe // substancia orgánica en principio de descomposición.
@@ -200,8 +200,7 @@ ACEITADOR: (lunf.) Sobornador.
 ACEITAR: (lunf.) Echar, o despedir a una persona, expulsar // cohechar, sobornar.
 ACEITAR LOS PATINES: (lunf.) Prostituir a una mujer.
 ACEITE: (lunf.) Despido, expulsión // gratificación, soborno.
-ACEITOSA: (pop.) Cabeza.
-(YAC.).
+ACEITOSA: (pop.) Cabeza. (YAC.).
 ACEITUNAS: (lunf.) Testículos.
 ACELERADO: (medic. y juv.) Excitado; (drog.) estimulado o excitado por drogas.
 ACELERAR EL CANCER: (juv.) Dar un cigarrillo.
@@ -579,7 +578,8 @@ AMACETADO: (pop.) Caballo con dificultad para andar, a causa de una fractura ya 
 ALZAR EL COPETE: (pop.) Contestar con altanería, insolentarse, rebelarse.
 ALZAR EL GALLO: (pop.) Mostrarse arrogante.
 ALZARSE: (pop.) Irse.
-ALZARSE CON EL SANTO Y LA LIMOSNA: (pop.) Llevarse todo, lo propio y lo ajeno. AM: (mat.infant.) Hambre.
+ALZARSE CON EL SANTO Y LA LIMOSNA: (pop.) Llevarse todo, lo propio y lo ajeno. 
+AM: (mat.infant.) Hambre.
 AMA: (pop.) Catriela de pechos en avanzada (JAS.).
 AMACHIMBRADO: (pop.) Amancebado.
 AMACHIMBRARSE: (pop.) Amancebarse, juntarse un hombre y una mujer.
@@ -1372,7 +1372,7 @@ BAREYE: (pop.) Tela de colores brillantes.
 BARMAN: (ingl.) Persona que prepara en un bar, detrás del mostrador, los aperitivos o cocteles.
 BARQUINAZO: (pop.) Desliz de la mina (JAS), infidelidad de la mujer (JFP).
 BARQUILLERO: (pop.) Vendedor ambulante de barquillos que lleva a la espalda, sujeto con una correa, en un tambor metálico los barquillos. El cilindro tiene tapa con ruleta con números del 1 al 3 y excepcionalmente 5, cantidad de barquillos que entrega al niño comprador que acciona la misma. Anuncia su paso con un triángulo metálico, o matraca, que golpea o acciona, en el primer caso con una varilla metálica, en el segundo girándola de uno a otro lado.
-BARRA: (pop.) Asociación de individuos de malos antecedentes (LCV), reunión de personas (LCV) reunión de individuos para cometer desmanes: patota (JAS), amigos comunes (JAS), reunión o asociación de personas (JFP); pandilla, gavilla, grupo de adeptos que sigue a alguien para apoyarlo, estimularlo y aplaudirlo // espacio, que separa por una barandilla, a los que asisten a las sesiones de un tribunal, legislatura o asamblea // público que en un espectáculo alienta a sus favoritos // cantidad numerosa de cosas o personas // pene // bar.
+BARRA: (pop.) Asociación de individuos de malos antecedentes (LCV), reunión de personas (LCV) reunión de individuos para cometer desmanes; patota (JAS), amigos comunes (JAS), reunión o asociación de personas (JFP); pandilla, gavilla, grupo de adeptos que sigue a alguien para apoyarlo, estimularlo y aplaudirlo // espacio, que separa por una barandilla, a los que asisten a las sesiones de un tribunal, legislatura o asamblea // público que en un espectáculo alienta a sus favoritos // cantidad numerosa de cosas o personas // pene // bar.
 BARRA BRAVA: (pop.) Simpatizantes de un club de fútbol organizados para cometer ataques o desmanes.
 BARRABASADA: (pop.) Acción atropellada, travesura grave.
 BARRACA: (pop.) Error, equivocación // barriga.
@@ -1468,7 +1468,7 @@ BEINE: (pop.) Vendedor ambulante turco o árabe (JFP) // árabe (LCV), turco (LC
 BEINETA: (pop.) Igual que beine (LCV).
 BEISBOL: (ingl). Base ball) Juego de pelota entre dos equipos.
 BEJARANO/NA: (pop.) Anciano, viejo, pasado de moda o de edad (JAS). 
-¡BELA ROBA!: (pop.) Expresión irónica o despectiva: ¡Buena Cosa!
+¡BELA ROBA!: (pop.) Expresión irónica o despectiva, ¡Buena Cosa!
 BELIN: (lunf.) Asunto, cuestión, pleito // nada // pene.
 BELINDO: (medic.) Bizco.
 BELINUN: (lunf.) Otario (JAS), merlo (JAS), tonto (JFP), mentecato, necio, bobo, papanatas, persona simple, fácil de engañar o confundir.
@@ -1982,7 +1982,8 @@ BY PASS: (medic.) Bifurcación o desvío quirúrgico para superar o sortear una 
 CABALA: (pop.) Cálculo supersticioso para adivinar una cosa // predicción de futuro // suposición, conjetura // maquinación, intriga.
 CABALETE: (delinc.) Bolsillo (BBL), bolsillo del traje en sentido general (AD.) // bolsillo superior del saco // maniobra de los punguistas para hurtar alhajas o dinero del transeúnte (LCV.), hurto efectuado con los dedos índices y mayor, teniendo _los brazos cruzados_ de un bolsillo del damnificado (JAS.).
 CABALETE A LA GURDA: (delinc.) Bolsillo lleno de dinero (AD.).
-CABALLERITO: (pop.) Jovencito muy presumido.: CABALLO (pop.) Persona ignorante.
+CABALLERITO: (pop.) Jovencito muy presumido.
+CABALLO: (pop.) Persona ignorante.
 CABALLO DEL COMISARIO: (pop.) Persona a favor de la cual se comete una arbitrariedad // persona que tiene ventajas.
 CABARET: (fr.) Lugar de diversión nocturna en el que se bebe y baila con mujeres contratadas.
 CABARETERA: (pop.) Alternadora de cabaret, copera.
@@ -2430,7 +2431,8 @@ CAÑA: (pop.) Borracho (C. de la P.), curdela (C. de la P.) // bebida hecha a ba
 CAÑA TACUARA: (pop.) Caña muy dura y gruesa (TG).
 CANAZO: (pop.) Cópula.
 CAÑEMU: (pop.) Vesr. de muñeca.
-CAÑERÍA: (pop.) Instrumento musical de viento CAÑIFLA: (pop.) Borracho.
+CAÑERÍA: (pop.) Instrumento musical de viento. 
+CAÑIFLA: (pop.) Borracho.
 CAÑISTA: (pop.) Bebedor de caña; persona que abusa de las bebidas alcohólicas.
 CAÑO: (pop.) Ano // molesto, pesado, intratable // habitación precaria, vivienda del atorrante (JAS) // (ins.) Artefacto explosivo // (drog.) Vena, arteria.
 CANO DE LA VERDURA: (pop.) Ano, conducto del recto, upingo (LCV)
@@ -3241,7 +3243,7 @@ CIRUELA: (delinc.) Pequerta cachiporra con una bola de hierro forrada de cuero (
 CIRUGÍA: (delinc.) Tajo que hace el ladrón carterista, cortando el bolsillo de la víctima exteriormente, para apoderarse del contenido del mismo.
 CIRUJA: (pop.) Persona que busca y/o comercia con los desperdicios, trapos, botellas, etc. que recolecta en los basurales o vaciaderos de residuos // morador de las proximidades de las quemas // vago (BRA.).
 CIRUJEAR: (pop.) Buscar desperdicios en los basurales.
-CITY: (ingI.) Zona céntrica de bancos, casas de cambio y oficinas.
+CITY: (ingl.) Zona céntrica de bancos, casas de cambio y oficinas.
 CÍVICO: (pop.) Vaso de cerveza pequeño (DDS) antiguo soldado de las milicias de la ciudad.
 CLANDE: (pop.) Apoc. de Clandestino.
 CLANDESTINO: (pop.) Prostíbulo no autorizado antes del año 1935 en que dejaron de existir los que obtenían habilitación municipal.
@@ -4542,7 +4544,7 @@ EL CLUB DE LINIERS: (fútb.) Igual que los de la "V" forzuda.
 EL CLUB DE VILLA CRESPO: (fútb.) Igual que Los Bohemios.
 EL CUADRO DE LA CIUDADELA: (futb.) Club Atlético San Martín, de Tucumán.
 EL CUENTO DE NUNCA ACABAR: (pop.) Asunto que se dilata y embrolla de modo que nunca se le ve fin (LS.).
-EL CUSIFAI: (pop.) despec. De: el señor, la persona, el individuo.
+EL CUSIFAI: (pop.) despec. De el señor, la persona, el individuo.
 EL DIA DE LA ESCARAPELA: (pop.) Nunca.
 EL EQUIPO DE ARROYITO: (fútb.) Club Atlético Rosario Central.
 EL EQUIPO DE JOSÉ: (fútb.) Racing Club.
@@ -5043,7 +5045,8 @@ ENYANTAR: (pop.) Comer (LCV.).
 ENYANTE: (pop.) Alimento, comida.
 ENYETADO/DA: (pop.) Persona de mala suerte // embrujado.
 ENYETAR: (pop.) Transmitir o comunicar a otro la yeta (TG.).
-¡EPA!: (pop.) ¡Cuidado!, ¡alto! ÉPOCA DEL QUINOTO: (pop.) Tiempo muy remoto.
+¡EPA!: (pop.) ¡Cuidado!, ¡alto! 
+ÉPOCA DEL QUINOTO: (pop.) Tiempo muy remoto.
 EQUIPO: (drog.) Elementos necesarios para drogarse // (ejérc., aer., arm.) Impedimenta militar // (fútb.) Conjunto de jugadores en una competencia que representa a un club // (dep.) Integrantes de cualquier conjunto en otros deportes.
 EQUIVOCARSE DE MEDIO A MEDIO: (pop.) Equivocarse casi totalmente.
 ERAMOS POCOS Y LA CHANCHA TUVO CRÍA: (pop.) Igual a Eramos pocos y parió la abuela .
@@ -5106,7 +5109,8 @@ ESCOBA DE QUINCE: (jgo.) Igual que Escoba.
 ESCOBA NUEVA BARRE BIEN: (pop.) Alusión al desempeño inicial eficiente y correcto de un funcionario, organismo o gobierno; empleado que por ser nuevo trabaja con eficiencia (FJS.).
 ESCOBERO: (mus.) Guitarrista.
 ESCOLASADA: (jgo.) Juego de azar con naipes o dados.
-ESCOLASADOR/ORA: (jgo.) Jugador (BBL.), jugador de cualquier juego de azar // profesional de juegos de azar ilícitos.: ESCOLASAR: (jgo.) Jugar a los naipes o dados por dinero, apostar // aceptar apuestas de esos juegos.
+ESCOLASADOR/ORA: (jgo.) Jugador (BBL.), jugador de cualquier juego de azar // profesional de juegos de azar ilícitos.
+ESCOLASAR: (jgo.) Jugar a los naipes o dados por dinero, apostar // aceptar apuestas de esos juegos.
 ESCOLASEADA: (jgo.) Igual que escolasada.
 ESCOLASEADOR/ORA: (jgo.) Igual que Escolasadorlora.
 ESCOLASEAR: (jgo.) Igual que Escolasar.
@@ -5540,7 +5544,7 @@ ESTULERO: (turf) Propietario o concurrente de un Stud // lo vinculado a un Stud.
 ETAMINA: (fr. étamine.) Tela rala y flexible, de lana o algodón para vestidos de señora (TG.).
 ETAPA INICIAL: (fútb.) Los primeros 45 minutos de juego en el fútbol.
 ETIQUETAR: (pop.) Situar a una persona en una posición, clase o partido determinado.
-¡EUREKA!: (gr.) Exclamación de alegría atribuida a Arquímedes: Lo encontré.
+¡EUREKA!: (gr.) Exclamación de alegría atribuida a Arquímedes. "Lo encontré".
 EURODÓLAR: (banc.) Dólar de EE.UU. invertido en Europa.
 EVAPORAR: (pop.) Desaparecer (JAS.).
 EX ABRUPTO: (lat.) Dicho inesperado, manifestado con calor y viveza (LS.); arrebatamiento.
@@ -5852,7 +5856,8 @@ FLACON/NA: (pop.) Muy flaco.
 FLACUCHENTO/TA: (pop.) Flacucho/cha.
 FLACUCHO/CHA: (pop.) Persona flaca.
 FLAN: (pop.) Fofo // postre hecho con huevo y azúcar a baño maría.
-FLAQUEAR: (pop.) Decaer el ánimo (LS.), aflojar (LS.) FLAQUEZA: (pop.) Debilidad.
+FLAQUEAR: (pop.) Decaer el ánimo (LS.), aflojar (LS.) 
+FLAQUEZA: (pop.) Debilidad.
 FLAUTA: (pop.) Metaf. por pene // pan alargado tipo francés.
 FLASH: (drog.) Sensación de bienestar producido por las drogas al aspirarlas, ingerirlas o inyectarlas // primer efecto de una droga inyectada al irrumpir masivamente en el torrente circulatorio // (pop.) Aparato con lámpara de destello luminoso intenso para obtener fotografías cuando la luz existente no es suficiente, // (ingl.) Anti denominación de las jergas de ladrones en Inglaterra.
 FLECHA: (pop.) Apetito sexual, // pene.
@@ -5866,7 +5871,7 @@ FLETERO: (pop.) Empresario de transportes de cargas generales, en vehículos des
 FLIA: (pop.) Familia.
 FLEPADO/DA: (hipp.) Copado // de novio // (drog.) drogado.
 FLIPARSE: (drog.) Drogarse.
-FLIPPER: (ingi.) Máquina electrónica de juegos de entretenimiento.
+FLIPPER: (ingl.) Máquina electrónica de juegos de entretenimiento.
 FLIRT: (íngl.) Amoríos (TG.), coquetería con que una mujer pretende conquistarse el amor de un hombre (TG.); galanteo sin mayor seriedad.
 FLIRTEAR: (pop.) Coquetear una mujer, procurando con sus gracias, palabras y donaire, agradar al hombre (TG.); enamorar; discreto juego amoroso que no se formaliza ni supone compromiso, galantear discretamente (LS.).
 FLIRTEO: (pop.) Acción y efecto de Flirtear. (LS.)
@@ -5964,7 +5969,7 @@ FRANGOLLERO/RA: (pop.) Persona que hace frangollos, que es improlijo, que hace l
 FRANGOLLO: (pop.) Acción y efecto de frangollar (LS.) // hacer una cosa de prisa y mal (LS.), chapucería, torpeza // revoltijo, mezcolanza // conflicto, problema.
 FRANGOLLON/NA: (pop.) El que hace las cosas mal y aprisa (LS.), Aumen. de Frangoyero/ra. // mal artesano (LS.)
 FRANGOYADO/DA: (pop.) Igual que Frangollado/da.
-FULERÍA: FRANGOYAR: (pop.) Igual que Frangollar.
+FRANGOYAR: (pop.) Igual que Frangollar.
 FRANGOYERO/RA: (pop.) Igual que Frangollero // ra.
 FRANGOYO: (pop.) Igual que Frangollo.
 FRANGOYON/NA: (pop.) Igual que Frangollón/na.
@@ -6000,7 +6005,7 @@ FRISER: (íngl. Freezer.) Congelador eléctrico.
 FRISÓN/NA: (pop.) Persona alta y gruesa (LCV.), corpulenta.
 FRITANGA: (pop.) Fritada mal hecha; fritura (LS.), fritada (LS).
 FRITO/TA: (pop.) Abrumado (FJS.), abatido, anodadado // fracasado, hundido // fastidiado // muerto.
-FRIYIDER: (ingi. Frigidaire.) Heladera eléctrica con refrigerador.
+FRIYIDER: (ingl. Frigidaire.) Heladera eléctrica con refrigerador.
 FROILÁN/A: (pop.) Pobre de espíritu (C. de la P.) cándido, bobo, estúpido, individuo tonto (YAC.).
 FRUGAL: (medíc.) Comatoso.
 FRUNCIDA: (pop.) Cobardía, miedo, susto.
@@ -6076,7 +6081,7 @@ FUNDIRSE: (pop.) Empobrecerse, arruinarse en sus bienes (LS), quebrar // morirse
 FUNEBRERO: (pop.) Empleado de casa de pompas fúnebres.
 FUNGHI: (lunf.) Igual que Funyi.
 FUNSHE: (lunf.) Igual que Funyi. Sombrero (ANON.1).
-FUTUTO/TA: FUNSHERÍA: (lunf.) Igual que Funyería.
+FUNSHERÍA: (lunf.) Igual que Funyería.
 FUNYERÍA: (lunf.) Sombrerería (AD.).
 FUNYI: (lunf.) Sombrero (JAS.).
 FUNYINGO/GA: (lunf.) Igual que Finyingo/ga.
@@ -6264,7 +6269,7 @@ GASTAR PÓLVORA EN CHIMANGOS: (pop.) Emplear actividad, tiempo y dinero en cosas
 GASTARLA: (futb.) Usar la pelota en forma contínua, con habilidad.
 GASTARLAS: (pop.) Proceder, portarse.
 GASTÓN/NA: (pop.) Gastador (LS.), derrochador (LS.).
-GATAPARIDA: (pop.) Juego de los muchachos que consiste en estrecharse unos a los otros, para hacer salir de la fila o rueda a alguno de ellos (TG.). Los participantes sentados en un banco, se empujan mutuamente hasta lograr que alguno o varios se caigan, quedando eliminados hasta que sólo queda uno: el ganador.
+GATAPARIDA: (pop.) Juego de los muchachos que consiste en estrecharse unos a los otros, para hacer salir de la fila o rueda a alguno de ellos (TG.). Los participantes sentados en un banco, se empujan mutuamente hasta lograr que alguno o varios se caigan, quedando eliminados hasta que sólo queda uno, el ganador.
 GATEADO: (pop.) Caballo de color acanelado (TG.), a veces con rayas negruzcas.
 GATEAR: (pop.) Andar a gatas (FJS.) // dormir de día. Igual que Catrifear (LCV.) // hurtar o robar de noche // engañar // tener aventuras galantes.
 GATERAS: (turf.) Compartimientos separados en cada uno de los cuales se ubica un caballo con su jinete, antes de largarse la carrera, los que se abren al darse la señal de partida. Han sustituido a las Cintas.
@@ -6542,16 +6547,19 @@ GUAMPUDO: (pop.) Igual que Guampón.
 GUANACO/CA: (pop.) Persona tonta, estúpida (TG.) // mal educada, de modales groseros.
 GUANTADA: (pop.) Guantazo, manotazo.
 GUANTON: (pop.) Golpe de puño dado con guante de box. También con la mano en la cara (TG.), puñetazo, (LS.), guantazo (LS.)
-GUAPEADA: (pop.) Guapeza // accion y efecto de guapear (LS.) GUAPEANDO: (pop.) Audazmente, valientemente, temerariamente.
+GUAPEADA: (pop.) Guapeza // accion y efecto de guapear (LS.) 
+GUAPEANDO: (pop.) Audazmente, valientemente, temerariamente.
 GUAPEAR: (pop.) Afrontar, encarar con coraje cualquier situación nesgosa.
 GUAPETON: (pop.) Bravucón // guapo que no lo es tanto.
 GUAPEZA: (pop.) Acción propia del Guapo, calidad de Guapo (LS.)
-GUAPO/PA: (pop.) Bien parecido // trabajador, resistente al trabajo (LS.) // arriesgado, animoso, corajudo, temerario // hombre pendenciero y perdonavidas, valentón, valiente (LS.) GUAPON/NA: (pop.) Aument. de Guapo/pa.
+GUAPO/PA: (pop.) Bien parecido // trabajador, resistente al trabajo (LS.) // arriesgado, animoso, corajudo, temerario // hombre pendenciero y perdonavidas, valentón, valiente (LS.) 
+GUAPON/NA: (pop.) Aument. de Guapo/pa.
 GUARACHA: (pop.) Baile centroamericano.
 GUARANGA: (pop.) Pene // persona cuyos hechos o dichos son torpes, rústicos o indelicados (L.S.)
 GUARANGADA: (quich. Guaranac) Grosería, acto incivil // acción o dicho del guarangolga (LS.)
 GUARANGO: (pop.) Persona torpe e incivil (TG.) que no sabe guardar los miramientos de la buena educación (TG.), descarado, inculto.
-GUARANGUEAR: (pop.) Actuar en forma guaranga, hacer majaderías (LS.) GUARANGUERIA: (pop.) Cualidad o condición de Guarango (TG.); acto, dicho u omisión manifiestamente contrario a las reglas de la cultura social (TG.), grosero (LS.), incivil (LS.)
+GUARANGUEAR: (pop.) Actuar en forma guaranga, hacer majaderías (LS.) 
+GUARANGUERIA: (pop.) Cualidad o condición de Guarango (TG.); acto, dicho u omisión manifiestamente contrario a las reglas de la cultura social (TG.), grosero (LS.), incivil (LS.)
 GUARDA: (pop.) Encargado de cobrar los boletos en un vehículo, y del servicio de un tren o tranvía y de conservar el orden (LS.)
 ¡GUARDA!: (pop.) ¡Atención! , ¡Cuidado! (JAS)
 ¡GUARDA EL POMO!: (pop.) Igual que ¡Guarda!
@@ -6566,7 +6574,8 @@ GUARDIA IMPERIAL: (fútb.) Hinchada del Racing Club.
 GUASA: (pop.) Burla.
 GUASADA: (pop.) Grosería, acto de mal gusto // acción o dicho de guasos (LS.)
 GUASCA: (quich. Huasca) Cuerda en general (LS.), azote (tira de cuero crudo usada como látigo (TG.), azote (LS.) // pene (ERDELV) // semen (ERDELV.)
-GUASCAZO: (pop.) Eyaculación // azote o latigazo con látigo o vara flexible (TG.) GUASERIA: (pop.) Igual que Guasada
+GUASCAZO: (pop.) Eyaculación // azote o latigazo con látigo o vara flexible (TG.) 
+GUASERIA: (pop.) Igual que Guasada
 GUASO/SA: (pop.) Huraño, corto de genio (TG.) grosero, ordinario, inculto, incivil (LS.), tosco, rústico (LS.), campesino sin cultura // (ejerc.) oficial, suboficial o soldado del arma de Caballería.
 GUASEAR: (pop.) Proceder como guaso.
 GUASON/NA: (pop.) Aument. de Guasolsa // burlón, chancero, bromista.
@@ -6689,7 +6698,8 @@ HACER EL BOCHO: (ins.) Igual que Hacer la croqueta.
 HACER EL CABALLITO: (futb.) Cometer la infracción de colocar un jugador su cuerpo debajo del adversario, en el momento que éste salta parra cabecear la pelota.
 HACER EL CALDO GORDO: (pop.) Favorecer a otro, aunque carezca de condiciones, facilitarle a otro los medios para que haga algo.
 HACER EL CALOTE: (delinc.) Estafar, robar, hurtar, cambiar con rapidez una cosa por otra en perjuicio de alguien.
-HACER EL CAMPO OREGANO: (pop.) Facilitar demasiado una empresa o tarea (LS.) HACER EL CAÑO: (futb.) Hacer pasar la pelota por entre las piernas de un jugador adversario.
+HACER EL CAMPO OREGANO: (pop.) Facilitar demasiado una empresa o tarea (LS.) 
+HACER EL CAÑO: (futb.) Hacer pasar la pelota por entre las piernas de un jugador adversario.
 HACER EL CHICHE: (futb.) Igual que Amasar la pelota.
 HACER EL DENTRE: (pop.) Igual que Hacer el entre.
 HACER EL DOS: (mat. inf.) Defecar.
@@ -6723,7 +6733,8 @@ HACER HISTORIA: (juv.) Obsesionarse, (pop.) hacer herejías, barbaridades (LS.),
 HACER HOCICAR: (pop.) Derrotar, vencer.
 HACER HUEVO: (pop.) Holgazanear.
 HACER HUMO: (pop.) Escapar (YAC.)
-HACER LA AMERICA: (pop.) Enriquecerse (TG.) // labrarse una posición (TG.) HACER LA BOLA: (drog.) Engañar, estafar.
+HACER LA AMERICA: (pop.) Enriquecerse (TG.) // labrarse una posición (TG.) 
+HACER LA BOLA: (drog.) Engañar, estafar.
 HACER LA BOLETA: (pop.) Asesinar, matar // castigar, multar, sancionar // copular, poseer una mujer.
 HACER LA CALLE: (pop.) Buscar una prostituta en la vía pública, sus clientes.
 HACER LA CAMA: (pop.) Tender una celada o emboscada, o trampa.
@@ -6804,7 +6815,7 @@ HACER UN TAXI: (delinc.) Robar o sustraer un taxi // (drog.) Viajar en un taxi c
 HACER UN TRABAJO: (delinc.) Robar (AD), efectuar cualquier sustracción.
 HACER UNA BURRA: (delinc.) Robar una caja de caudales (mediante efracción) (AD).
 HACER UNA CAMA: (pop.) Preparar una trampa a otra Persona.
-HACER UN AGUJERO: HACER UNA CASIMBA: (delinc.) Punguear una cartera (C. de la P.)
+HACER UNA CASIMBA: (delinc.) Punguear una cartera (C. de la P.)
 HACER UNA FARMACIA: (delinc.) Robar en una farmacia.
 HACER UNA JODA: (pop.) Bromear, chancear.
 HACER UNA MUSICA: (delinc.) Robar una cartera (AD) o billetera de los bolsillos.
@@ -6813,7 +6824,8 @@ HACER UNA VACA: (pop.) Formar un fondo común para una apuesta o juego.
 HACER VENA: (drog.) Inyectar en forma endovenosa una droga.
 HACER VIDA DE SOLTERO: (pop.) Dícese de un casado que no se conforma con su mujer.
 HACER VISTA: (futb.) Seguir con la mirada el movimiento de la pelota, para apreciar su trayectoria.
-HACER VOLAR: (pop.) Despedir, expulsar, echar a una persona // provocar el aborto (VB.) HACERLA CORTA: (pop.) Poner fin a una entrevista, conversación o situación.
+HACER VOLAR: (pop.) Despedir, expulsar, echar a una persona // provocar el aborto (VB.) 
+HACERLA CORTA: (pop.) Poner fin a una entrevista, conversación o situación.
 HACERLA LUNGA: (pop.) No terminar más, prolongar demasiado una conversación o tarea.
 HACERLE CAER LAS MEDIAS: (pop.) Sorprender a otro en algo que no deseaba se viera // asustar.
 HACERLE EL JUEGO: (pop.) Ayudar a otro.
@@ -6874,7 +6886,9 @@ HAMAQUE: (hipp.) Amague o esguince con movimientos de cintura y torso.
 HAMSTER: (alem.) Roedor pequeño utilizado para experimentos en laboratorio, o como mascota familiar.
 HAND: (ingl. futb..) Infracción cometida al tocar la pelota con la mano.
 HANDICAP: (delinc.) Antecedentes contravencionales y delictuosos de un malviviente // (ingl.) Ventaja que se concede en algunos deportes a otros jugadores de menores condiciones // (pop.) Facilidad, superioridad.
-HANTINKA Igual que Hantyrka.: HANTYRKA Jerga delictiva en Bohemia.: HAPPENING: (ingl.) Espectáculo artístico improvisado, alrededor de un tema destinado a provocar la participación del público.
+HANTINKA: Igual que Hantyrka.
+HANTYRKA: Jerga delictiva en Bohemia.
+HAPPENING: (ingl.) Espectáculo artístico improvisado, alrededor de un tema destinado a provocar la participación del público.
 HARAKIRI: (jap.) Suicidio abriéndose el vientre con una espada.
 HARAS: (fr.) Criadero de caballos destinado al mejoramiento de las razas (TG.).
 HARINA DE OTRO COSTAL: (pop.) Expresión utilizada como argumento para significar que lo que se quiere hacer valer, no tiene vigencia para lo que se está tratando.
@@ -6979,7 +6993,7 @@ HORROROSO/SA: (pop.) Mujer fea // muy feo.
 HORS D'OEUVRE: (fr.) Entremeses que se sirven en una comida como primer plato.
 HORTELANO: (pop.) Ano (VB.).
 HOSTESS: (ingl.) Azafata, camarera de avión; de ómnibus con servicio especial de turismo; y de trenes de lujo.
-HOT DOG: (ingI.) Emparedado de salchicha de Viena caliente. 
+HOT DOG: (ingl.) Emparedado de salchicha de Viena caliente. 
 HOTEL: (delinc.) Cárcel.
 HOTEL-ALOJAMIENTO: (pop.) Hotel habilitado para citas amorosas.
 HOTEL DEL GALLO: (pop.) Antiguo Departamento de Policía en la calle Bolívar frente a la Plaza de Mayo, demolido en 1899, y el actual de la calle Moreno 1550 habilitado el 4 de noviembre de 1888 hasta principios de siglo.
@@ -7022,7 +7036,7 @@ HURGUETE: (pop.) Fisgón, curioso/ / rebuscador, persona amiga de revolverlo tod
 HURGUETEAR: (pop.) Curiosear, fisgar // rebuscar, revolver por si se encuentra algo que averiguar o aprovechar (LS.).
 HUSMEAR: (pop.) Indagar con disimulo, averiguar. 
 HUSMEADOR/ORA: (pop.) Persona que husmea.
-HUSMEÓN/ONA: : (pop.) Curioso, afecto a indagar vidas ajenas, con fines de difusión, husmeador/ra.
+HUSMEÓN/ONA: (pop.) Curioso, afecto a indagar vidas ajenas, con fines de difusión, husmeador/ra.
 I.B.M: (pop.) Cabeza.
 ICE CREAM: (ingl.) Helado de crema con soda.
 ICEBERG: (ingl.) Isla flotante de hielo en los mares polares (LS).
@@ -7074,7 +7088,7 @@ INDINO: (pop.) Pillo, bribón.
 INDIO/A: (pop.) Persona de facciones aindiadas // alborotador, revoltoso, travieso, peleador (JAS.).
 INDIQUE: (delinc.) Entregador (AD), igual que Santero (AD.) e Indicador (AD.).
 INDIRECTA: (pop.) Frase con doble intención (JAS.).
-IMPOTENTE: INDIVIDUO CALZADO: (pop.) Armado.
+INDIVIDUO CALZADO: (pop.) Armado.
 INDIVIDUO DE SIETE SUELAS: (pop.) Muchacho impetuoso (VB).
 INDUSTRIAL: (drog.) Tubo de cigarrillo vaciado de tabaco y rellenado con marihuana // marihuana de cáñamo industrial y por tanto de bajo contenido activo de droga.
 INFAME: (pop.) Detestable (LS.) // pésimo (LS.).
@@ -7099,7 +7113,7 @@ INHABILITADO: (futb.) Jugador en posición de off side.
 INICIADO/DA: (drog.) Persona incorporada a la drogadicción.
 INICIAR: (drog.) Aceptar que una persona comience en un lugar de consumo de drogas a incorporarse a esa práctica // instruir acerca del consumo de alcaloides en forma práctica.
 INNOMBRABLE: (pop.) Lo que no se puede nombrar, bajo supuesto riesgo de sufrir desgracias o males.
-IR MUERTO EN LA PARADA: INODORO: (pop.) Automóvil patrullero de la Policía de la Provincia de Buenos Aires de color blanco con techo negro.
+INODORO: (pop.) Automóvil patrullero de la Policía de la Provincia de Buenos Aires de color blanco con techo negro.
 INQUILINATO: (pop.) Casa de vecindad (LS) // igual que Conventiyo, Convento (JAS.), lugar origen del lunfardaje (JAS.), conventillo (LS.).
 INSAI: (futb. ingl. Inside.) Jugador de medio campo.
 INSTRUCCIÓN: (delinc) Sentencia penal desfavorable // pena de reclusión o prisión por muchos años.
@@ -7261,7 +7275,7 @@ JEFE: (pop.) Tratamiento de subordinación, respeto o consideración (TG.).
 JEME: (pop.) Pequeño palmo (VB.), distancia entre la yema del dedo pulgar y el índice de la misma mano, que se toma abriendo la misma el máximo posible (JAS.). Hoy es palabra culta según el diccionario de la R.A.E., edición 20a, de 1984.
 JEJÉN: (pop.) Especie de mosquito cuya picadura produce ardor e irritación de la piel.
 JEREMIADA: (pop.) Lamentación fastidiosa o ridícula (LS).
-JERGA: Léxico; modo de hablar de una asociación, corporación, cofradía (JAS.), lunfardo (LCV.). Es palabra culta según la R.A.E. que en la 20a. edición de su Diccionario año 1984 la define como: Lenguaje especial y familiar que usan los individuos de ciertas profesiones y oficios, como toreros, estudiantes, etc. // prenda de lana que se coloca sobre la sudadera al ensillar un caballo.
+JERGA: Léxico; modo de hablar de una asociación, corporación, cofradía (JAS.), lunfardo (LCV.). Es palabra culta según la R.A.E. que en la 20a. edición de su Diccionario año 1984 la define como "Lenguaje especial y familiar que usan los individuos de ciertas profesiones y oficios, como toreros, estudiantes, etc." // prenda de lana que se coloca sobre la sudadera al ensillar un caballo.
 JERINGA: (pop.) Incomodidad // persona importuna, molesta, cargosa, fastidiosa, insoportable, pesada // conversación aburrida, charla inútil // insistencia o porfía (LS.).
 JERINGAR: (drog.) Aplicar drogas mediante inyección // (pop.) Molestar, incomodar, fastidiar // fornicar // conversar de vanalidades // insistir, porfiar.
 JERINGAZO: (pop.) Cópula // acción de jeringar.
@@ -7497,7 +7511,8 @@ LA TIERRA: (definc.) Ex-prisión de Ushuaia en Tierra del Fuego, que ha sido des
 LA TUERTA: (pop.) El pene.
 LA VERDAD DE LA MILANESA: (pop.) Verdad oculta que se pone de manifiesto.
 LA VUELTA DEL PERRO: (pop.) Costumbre de la gente joven del interior del país, de pasear en las plazas públicas transitando las mujeres en un sentido y los hombres en otro, para encontrarse en cada vuelta de frente, y a veces dirigirse la palabra.
-LABERINTO: (delinc.) Impresión digital (LCV.) LABIA: (pop.) Igual que Chamuyo, locuacidad (JAS.).
+LABERINTO: (delinc.) Impresión digital (LCV.) 
+LABIA: (pop.) Igual que Chamuyo, locuacidad (JAS.).
 LABIADOR/ORA: (pop.) Hablador chismoso.
 LABOR: (pop.) Empleo (LCV.).
 LABORO: (pop.) Trabajo (YAC.).
@@ -7516,7 +7531,7 @@ LACONECO: (lunf.) Lacónico (JAS.).
 LACROSE: (pop.) Billete antiguo de diez pesos moneda nacional. (Por el color verde de los tranvías de la empresa Lacroze).
 LACROZE: (pop.) Igual que Lacrose.
 LACHE: (pop.) Afer. de Cambalache (AD.), montepío (AD.), casa de compra-venta.
-LADEADO/DA: (pop.) Resentido, enojado, malhurnorado // rústico, tosco // mujer mal puesta, fea y medio derrengada (LS:) // pervertido.
+LADEADO/DA: (pop.) Resentido, enojado, malhurnorado // rústico, tosco // mujer mal puesta, fea y medio derrengada (LS.) // pervertido.
 LADEAR: (pop.) Hacer a un lado (YAC.)
 LADEARSE: (pop.) Resentirse, enojarse sin causa que se conozca // pervertirse.
 LADERO/RA: (pop.) Persona que ayuda a otra // caballo que tira de un vehículo acompañando a otro, fuera de las varas (LS.) // (delinc.) auxiliar del delito que ayuda a los punguistas-Ianceros (LCM); cómplice, ayudante del carterista y de un delincuente en general.
@@ -7606,7 +7621,7 @@ LARGO Y TENDIDO: (pop.) Con profusión // expresión que alude a la necesidad de
 LARGONJI: (fr.) Transposición anagramática agregando una 'L' inicial y un sufijo final a elección, que utilizó el argot francés en la primera mitad del siglo pasado.
 LARGUERO/RA: (pop.) Persona que demora mucho en hacer o decir una cosa; que emplea más tiempo que el regular (LS.).
 LARGUIA: (pop.) Igual que Largo/a.
-LAS DIECIOCHO: (futb.) Igual que Area penal y Area: grande.
+LAS DIECIOCHO: (futb.) Igual que Area penal y Area grande.
 LAS PAREDES OYEN: (pop.) Expresión alusiva al cuidado que debe tenerse al hablar lo que no se desea que trascienda.
 LAS PAREDES TIENEN OJOS: (pop.) Expresión alusiva a que no se deben realizar cosas malas o indebidas, en la creencia que no se descubrirán.
 LAS PARTES: (pop.) Organos sexuales externos en ambos sexos (ERDELV.).
@@ -8110,7 +8125,7 @@ MAILLOT: (fr.) Traje o malla de baño.
 MAITRE D'HOTEL: (fr.) Igual que Metre.
 MAJESTUOSO: (pop.) Elegante con vulgaridad.
 MALBARAJADO: (pop.) Complicado // (jgo.) Mazo de naipes mal mezclados.
-MAL BICHO: (pop.) Persona desleal // de malos sentimientos: de intención perversa.
+MAL BICHO: (pop.) Persona desleal // de malos sentimientos; de intención perversa.
 MAL CORAZÓN: (pop.) Persona de malos sentimientos // cruel.
 MAL DE OJO: (pop.) Embrujo, hechizo, influencia maléfica supersticiosa // mal supuestamente causado con la mirada.
 MAL DE MUCHOS CONSUELO DE TONTOS: (pop.) Alusión a que algunos consideran más llevadera una desgracia, cuando también la sufren otros.
@@ -8274,7 +8289,8 @@ MANGRULLO: (pop.) Parag. por Mango // atalaya de troncos de árboles con platafo
 MANGRUYO: (pop.) Igual que Mangrullo.
 MANGUEAR: (lunf.) Igual que Mangar.
 MANGUELLI: (pop.) Pedigüeño (LCV); igual que Manguero/ra.
-MANGUERA: (pop.) Metaf. por Pene (LCV.); miembro viril // manga (BRA.) MANGUERO/RA: (pop.) Sableador (ERDELV.); Individuo pedigüeño (LCV.) // mendigo.
+MANGUERA: (pop.) Metaf. por Pene (LCV.); miembro viril // manga (BRA.) 
+MANGUERO/RA: (pop.) Sableador (ERDELV.); Individuo pedigüeño (LCV.) // mendigo.
 MANGUETA: (delinc.) Ladrón que imprime en substancias blandas, las características de las llaves de las que se apodera, restituyéndolas luego al lugar donde se hallaban // igual que Manguero/ra (JAS).
 MANGUETE NACIONAL: (pop.) Billete de un peso moneda nacional (ERDELV.)
 MANGUITA: (pop.) Agente de Policía (por las mangas blancas que usan en servicio).
@@ -8296,8 +8312,9 @@ MANILARGO: (pop.) Persona propensa a apoderarse de lo ajeno; largo de manos // l
 MANIOBRA: (pop.) Ardid para engañar, despistar o desprestigiar a otros. .
 MANIOBRAR: (pop.) Engañar, trampear.
 MANIPULACIÓN: (pop.) Maniobra, manejo destinado a enganar.
-MANIQU#: (fr. Mannequin) Figura o cuerpo articulado para exhibir ropas masculinas o femeninas // persona que presenta prendas de vestir usando las mismas en un desfile o muestra // persona falta de carácter y voluntad.
-MANISERO: (turf.) Jockey inhábil // (pop.) vendedor ambulante de maní (FJS.) MANIVELA: (pop.) Igual que Manija.
+MANIQUÍ: (fr. Mannequin) Figura o cuerpo articulado para exhibir ropas masculinas o femeninas // persona que presenta prendas de vestir usando las mismas en un desfile o muestra // persona falta de carácter y voluntad.
+MANISERO: (turf.) Jockey inhábil // (pop.) vendedor ambulante de maní (FJS.) 
+MANIVELA: (pop.) Igual que Manija.
 MANO: (pop.) Lado (LCV.); costado derecho (LCV.) // ayuda desinteresada de una persona a otra, patrocinio, favor // auxilio, socorro // habilidad // (jgo.), el primer jugador en el orden de los que juegan una partida de naipes.
 MANO A MANO: (pop.) Conversación o juego entre dos personas // sin deuda.
 MANO CON CAYOS: (pop.) Hombre trabajador.
@@ -9464,7 +9481,7 @@ OFICHE: (ins.) Oficial de las Fuerzas Armadas, de Seguridad, Policiales o Penite
 OFICIALISMO: (pop.) Partido del gobierno // simpatizantes del partido que desempeña el Gobierno.
 OFRI: (pop.) Vesr. de Frío.
 OFSAI: (pop.) Igual que Off side.
-¡ÓIA!: (pop.) Expresión de asombro: ¡Oh!.
+¡ÓIA!: (pop.) Expresión de asombro "¡Oh!".
 ¡OIDIÓ!: (pop.) Igual que ¡Oidioca!.
 ¡OIDIOCA!: (pop.) ¡Dios mío!; ¡por Dios!; ¡Válgame Dios!
 OÍDOS DE MERCADER: (pop.) Hacerse el sordo no queriendo oir lo que se dice.
@@ -9521,7 +9538,7 @@ OLLA: (pop.) Vagina (VB.).
 OLLAZO: (futb.) Igual que Centro de la olla.
 OMBUDSMAN: (suec.) Defensor del pueblo en otros países. Entre nosotros, en Buenos Aires, el funcionario denominado Controlador General Comunal, ante el cual se pueden presentar denuncias o quejas alusivas a temas municipales.
 OMESPÚN: (pop.) Igual que Homespun.
-ON DE ROC: (ingl.) On the roc: sobre las rocas) Bebida que se sirve sobre trozos de hielo.
+ON DE ROC: (ingl.) (On the roc: sobre las rocas) Bebida que se sirve sobre trozos de hielo.
 ON LENDING: (ingl.) (banc.) Représtamo monetario crediticio efectuado a un país para la refinanciación de su deuda externa, por bancos internacionales.
 ONCE: (futb.) Igual que Cuadro.
 ONDA: (pop.) Dato, noticia // informe secreto, información confidencial // conocimiento.
@@ -9596,7 +9613,8 @@ OVEJA NEGRA: (pop.) Persona que en un grupo o familia, difiere desfavorablemente
 OVER: (ingl.) Estilo de natación en el que el deportista avanza pasando el brazo por encima de la cabeza.
 OVERO/RA: (pop.) Lleno de hematomas // caballo o vaca con manchas de distinto color en su pelaje, generalmente blancas, marrones o negras.
 OVEROL: (ingl. Overall) Traje de faena de una pieza, enterizo o con pechera y tiradores cruzados a la espalda; mameluco de mecánico; mono deportivo o de trabajo.
-OVERTURA: (pop.) Igual que Obertura. O.V.N.I.: (pop.) Objeto volador no identificado.
+OVERTURA: (pop.) Igual que Obertura. 
+O.V.N.I.: (pop.) Objeto volador no identificado.
 OXFORD: (ciudad inglesa) Tela para camisas de cierto grosor y trama cruzada // pantalones de piernas muy anchas en boga en la década 1920_1930.
 OXIDADO/DA: (pop.) Estropeado // persona avejentada, vieja // enfermo // agotado.
 OXIGENADO/DA: (pop.) Persona que se tiñe el cabello de color rubio.
@@ -9666,7 +9684,8 @@ PALA: (pop.) Conversación, charla // lengua // cuchillo // (drog.) jeringa de i
 PALA PALA: (pop.) Baile del interior del país, de fines del siglo pasado.
 PALABRAO: (bras.) Lenguaje soez en el Brasil.
 PALABRAS MAYORES: (pop.) Las referidas a un asunto más importante que lo que se está tratando (FJS.).
-PALANCA: (pop.) Persona de influencia (LCV.), que apoya, ayuda, favorece o protege a otra // ascendiente, influencia, predicamento, valimiento // intercesión // recomendación.: PALANGANA: (pop.) Pedante, fanfarrón, jactancioso // charlatán // tonto (LCV.), sin ilustración (LCV.); torpe (LCV.); botarate (LCV.); persona sin juicio (TG.).
+PALANCA: (pop.) Persona de influencia (LCV.), que apoya, ayuda, favorece o protege a otra // ascendiente, influencia, predicamento, valimiento // intercesión // recomendación.
+PALANGANA: (pop.) Pedante, fanfarrón, jactancioso // charlatán // tonto (LCV.), sin ilustración (LCV.); torpe (LCV.); botarate (LCV.); persona sin juicio (TG.).
 PALANGANADA: (pop.) Desfachatez; jactancia/ charlatanería // dicho o hecho propio del palangana
 PALANGANEAR: (pop.) Jactarse // echar bravatas, fanfarronear // hablar mucho y sin sentido // tontear.
 PALANQUEADA: (pop.) Acción y efecto de Palanquear.
@@ -9742,7 +9761,7 @@ PAN FRANCÉS: (pop.) Pan común de mesa esponjado y sin grasa // manifestación 
 PAN PARA HOY Y HAMBRE PARA MAÑANA: (pop.) Situación de escasez de recursos por la que se pasa.
 PANACHE: (fr.) Verduras surtidas hervidas.
 PANADERÍA: (delinc.) Comisaría (AD.).
-PANADERO: (pop.) Semilla del cardo que separada de la flor es llevada por el viento a favor de largas y pequeñas fibras que posee, y con que los niños juegan retirando la semilla, arrojando el resto a favor del viento y diciendo: “Panadero tráigame un kilo de pan”.
+PANADERO: (pop.) Semilla del cardo que separada de la flor es llevada por el viento a favor de largas y pequeñas fibras que posee, y con que los niños juegan retirando la semilla, arrojando el resto a favor del viento y diciendo “Panadero tráigame un kilo de pan”.
 PANAGRA: (pop.) Ambulancia // camión celular.
 PANARINO: (pop.) Igual que Panaro (LCV.). Trasero.
 PANARO: (pop.) Traste (LCV.), nalgas (LCV.).
@@ -9807,7 +9826,8 @@ PAPELONEAR: (pop.) Hacer el ridículo a causa de desaciertos o errores // aparen
 PAPELONERO/RA: (pop.) Engreído, jactancioso, vanidoso // persona que frecuentemente pasa vergüenza por sus desaciertos o errores.
 PAPER: (ingl.) Informe confidencial de un servicio de inteligencia.
 PAPERO: (pop.) Vendedor de papas, especialmente ambulante (LS.) // (drog.) Drogadicto.
-PAPIAMENTO: (pop.) Jerigonza (LS.) // dialecto castellano hablado en Curazao (LS.) PÁPIRA: (pop.) Binetera, cartera (AD.).
+PAPIAMENTO: (pop.) Jerigonza (LS.) // dialecto castellano hablado en Curazao (LS.) 
+PÁPIRA: (pop.) Binetera, cartera (AD.).
 PAPIROFLEXIA: (pop.) Arte de confeccionar Papirolas.
 PAPIROLA: (pop.) Pájara, pajarita de papel plegado.
 PAPIROTE: (pop.) Tonto, bobalicón.
@@ -9868,7 +9888,8 @@ PARAR LAS PATAS: (pop.) Morir (LCV.); igual que Estirar las patas.
 PARAR LOS PIES: (pop.) Detener o moderar la acción de otros // hacer frente.
 PARARSE: (pop.) Enriquecerse imprevistamente; ganar mucho dinero; lograr fortuna // prosperar, progresar, mejorar de suerte // asumir una actitud arrogante y agresiva (TG.).
 PARARSE PARA TODA LA COSECHA: (pop.) Enriquecerse para toda la vida // obtener rápidos y grandes beneficios en una actividad.
-PARÁTE: (pop.) Detención, estancamiento o suspensión transitoria de una actividad // (turf.) Disminución de la velocidad de un caballo por cansancio, fatiga o extenuación. : PARATRÁS: (pop.) Pederasta pasivo masculino.
+PARÁTE: (pop.) Detención, estancamiento o suspensión transitoria de una actividad // (turf.) Disminución de la velocidad de un caballo por cansancio, fatiga o extenuación.
+PARATRÁS: (pop.) Pederasta pasivo masculino.
 PARAVÉN: (fr. Paravent) Biombo, mampara.
 PARCHE: (pop.) Remiendo // retoque de pintura en una pared mal efectuado // solución parcial o provisoria de un asunto // tambor.
 PARDEJÓN/NA: (pop.) Despect. de Pardo/da; negro, mulato.
@@ -9954,7 +9975,8 @@ PASAR LA MANO: (pop.) Adular; halagar.
 PASAR LA PELOTA: (pop.) Transferir la responsabilidad a otro.
 PASAR POR ALTO: (pop.) Omitir, no ver, no advertir algo.
 PASAR POR ARRIBA: (pop.) Eludir una instancia superior.
-PASAR POR ENCIMA: (pop.) Igual que Pasar por arriba, PASAR RASPANDO: (pop.) Pasar muy cerca.
+PASAR POR ENCIMA: (pop.) Igual que Pasar por arriba.
+PASAR RASPANDO: (pop.) Pasar muy cerca.
 PASAR UN CALOR: (pop.) Pasar vergüenza.
 PASAR UN TRAGO AMARGO: (pop.) Pasar por una situación difícil.
 PASAR UN VERANO: (pop.) Igual que Pasar un calor.
@@ -9964,7 +9986,8 @@ PASARSE: (pop.) Atreverse, descomedirse // faltarle el respeto a alguien, insole
 PASARSE AL PATIO: (pop.) Propasarse (TG.), tomarse excesiva confianza o familiaridades que no corresponden con una persona (TG.).
 PASARSE DE LA RAYA: (pop.) Ir más allá de lo que corresponde, o está permitido.
 PASARSE DE LISTO: (pop.) Equivocarse.
-PASARSE DE REVOLUCIONES: (pop.) Excederse en una actividad o trabajo, más de lo requerido, o acostumbrado. : PASARSE DE VIVO: (pop.) Comportarse procurando sacar ventajas de cualquier forma.
+PASARSE DE REVOLUCIONES: (pop.) Excederse en una actividad o trabajo, más de lo requerido, o acostumbrado.
+PASARSE DE VIVO: (pop.) Comportarse procurando sacar ventajas de cualquier forma.
 PASARSE LA PELOTA: (pop.) Derivar de uno a otro una responsabilidad.
 PASCUALINA: (pop.) Mujer sin viveza (LCV.), persona simple, necia, boba, falta de inteligencia, tonta // colitis, diarrea // deyección, excrementos, estiércol.
 PASCUALETI: (pop.) Individuo tonto (LCV.). Igual que otario (LCV.).
@@ -10061,7 +10084,8 @@ PATIYUDO/DA: (pop.) Igual que Patilludo/da.
 PATO/TA: (pop.) Persona necesitada, sin dinero, pobre, indigente // mojado por el agua // (turf) Perdedor en las carreras de caballos // (dep.) antiguo juego y deporte en la campaña en que dos bandos de jinetes se disputaban la posesión de un pato metido en una bolsa con la cabeza afuera. Hoy se utiliza una pelota con asas, dispuesta a propósito.
 PATOCHADA: (pop.) Disparate, sandez.
 PATOIS: (fr.) Jerga delincuente en Francia;argot.
-PATOTA: (pop.) Pandilla de jóvenes que se reúnen en la calle y atacan a determinadas personas haciéndoles daño o mofándose de ellas, ya por venganza o antipatía, ya por diversión y entretenimiento (TC.); reunión o grupo formado por varias personas (LCV.), generalmente muchachos, a veces provocadores y agresivos, que cometen desmanes en lugares públicos y comercios, perteneciendo a diversas extracciones sociales; pandilla de jóvenes bullangueros (YAC.) // (polic.) pequeño grupo de personal policial de Investigaciones, en ocasión de recorrida callejera. : PATOTEAR: (pop.) Provocar pendencias, agredir // cometer desmanes en grupo.
+PATOTA: (pop.) Pandilla de jóvenes que se reúnen en la calle y atacan a determinadas personas haciéndoles daño o mofándose de ellas, ya por venganza o antipatía, ya por diversión y entretenimiento (TC.); reunión o grupo formado por varias personas (LCV.), generalmente muchachos, a veces provocadores y agresivos, que cometen desmanes en lugares públicos y comercios, perteneciendo a diversas extracciones sociales; pandilla de jóvenes bullangueros (YAC.) // (polic.) pequeño grupo de personal policial de Investigaciones, en ocasión de recorrida callejera.
+PATOTEAR: (pop.) Provocar pendencias, agredir // cometer desmanes en grupo.
 PATOTERAJE: (pop.) Grupo de patoteros.
 PATOTERISMO: (pop.) Acción y efecto de patotear.
 PATOTERO: (pop.) Integrante de una patota; el que forma parte de una patota (TG.).
@@ -10128,11 +10152,12 @@ PECHUGA: (pop.) Senos de mujer.
 PECHUGONA: (pop.) Mujer de pechos abultados o prominentes.
 PEDALEADO: (pop.) Caminado // trabajado.
 PEDALEAR: (pop.) Andar a pie; caminar mucho; andar en bicicleta // trabajar esforzadamente // eludir compromisos // trampear.
-PEDALEO: (pop.) Acción y efecto de PEDALERO/RA: (pop.) El que posterga.
+PEDALEO: (pop.) Acción y efecto de pedalear.
+PEDALERO/RA: (pop.) El que posterga.
 PEDAZO: (pop.) Miembro viril.
 PEDAZO DE PAN: (pop.) Persona buena; bonachona.
 PEDICURO: (medic.) Médico patólogo.
-PEDIGRÍ: (ingl. Pedigree: genealogía) Ascendencia (TC.) // (polic. y delinc.) Antecedentes delictuosos o contravencionales de una persona.
+PEDIGRÍ: (ingl. Pedigree | genealogía) Ascendencia (TC.) // (polic. y delinc.) Antecedentes delictuosos o contravencionales de una persona.
 PEDIR AGUA: (pop.) Solicitar clemencia, rendirse // alusión a los pantalones largos que son algo cortos y no llegan al calzado.
 PEDIR LA ESCUPIDERA: (pop.) Mostróse cobarde (TC.); tener miedo en una situación en que se necesita serenidad y sangre fría (TG.).
 PEDIR LA LUNA: (pop.) Pedir cosas imposibles o de difícil obtención.
@@ -10210,7 +10235,8 @@ PELODURO: (pop.) Provinciano // persona de cabello negro y rígido.
 PELÓN/NA: (pop.) Persona de escasos recursos económicos // durazno de cáscara lisa, sin pelusa // calvo.
 PELONA: (pop.) La Muerte (LS.).
 PELOTA: (pop.) Especie de cajón de cuero crudo que se usaba como embarcación para cruzar un río angosto o arroyo (LS.), tirando desde la orilla opuesta otra persona // atención que se presta a otro // cabezal/ rumor // (drog.) Paquete de drogas.
-PELOTAS: (pop.) Testículos (VB.). : PELOTEAR: (pop.) Llevar de un lado a otro, incomodar, traer mal a otro // bromear // (futh.) practicar los jugadores con el arquero de su mismo equipo // dominar ampliamente al equipo adversario.
+PELOTAS: (pop.) Testículos (VB.).
+PELOTEAR: (pop.) Llevar de un lado a otro, incomodar, traer mal a otro // bromear // (futh.) practicar los jugadores con el arquero de su mismo equipo // dominar ampliamente al equipo adversario.
 PELOTERA: (pop.) Riña // desorden // altercado, discusión.
 PELOTUDEAR: (pop.) Hacer tonterías // perder el tiempo.
 PELOTUDEZ: (pop.) Necedad, tontería, torpeza.
@@ -10258,7 +10284,7 @@ PENSAMIENTO: (pop.) Sospecha, recelo // antiguo baile criollo.
 PENSAROSA: (pap.) Cabeza (LCV.), cráneo.
 PENSIóN: (tur.) Atención de un caballo de carrera o salto por el cuidador.
 PEOR ES NADA: (pop.) Esposo/sa (TC.); compañero/ra; novio/a (TC.); pretendiente (TC.), mujer (YAC.).
-PENTHOUSE: (ingi.: tejado) Casa edificada en el último piso de un edificio de departamentos.
+PENTHOUSE: (ingl.: tejado) Casa edificada en el último piso de un edificio de departamentos.
 PEPA: (delinc.) Pena de prisión perpetua (G. y P.) // (aer.) bomba, proyectil // (ins.) granada // (futb.) gol // (pop.) Hipoc. de Josefa.
 PEPE: (pop.) Embriaguez, borrachera // borracho, ebrio // hipoc. de José.
 PEPÉS: (mat.inf.) Zapatitos.
@@ -10409,7 +10435,8 @@ PIANTARSE: (lunf.) Afer. de Espiantarse; escaparse (YAC.), huir // enloquecerse,
 PIANTE: (lunf.) Afer. de Espiante. Acción y efecto de Piantar.
 PIAYENTÍN: (pop.) Igual que Piachentín // italiano (YAC.).
 PIBE/BA: (lunf. ital. Pivello) Niño (LCV.), muchacho, jovencito, chiquilín (YAC.); individuo de sexo masculino aún cuando sea adulto.
-PIBERÍO: (lunf.) Conjunto de pibes o chiquillos (YAC.). : PIBETE: (lunf.) Muchacho (AD.); menor de edad (AD.), pilluelo (AD.).
+PIBERÍO: (lunf.) Conjunto de pibes o chiquillos (YAC.).
+PIBETE: (lunf.) Muchacho (AD.); menor de edad (AD.), pilluelo (AD.).
 PIBITO/TA: (lunf.) Dimin. de Pibe/ba.
 PIC NIC: (Ingl.) Paseo campestre con almuerzo.
 PICA: (pop.) Inquina, odio, resentimiento mutuo.
@@ -10592,12 +10619,13 @@ PIOJOSA: (pop.) Cabeza (LCV.V/ persona sin mérito alguno // camión celular par
 PIOJOSO/SA: (pop.) Miserable, mezquino // sucio, harapiento // insignificante, sin ningún valor.
 PIOLA: (pop.) Cordel // persona avispada, astuta, hábil (JC.), despabilada, lista (BRA.) // traviesa, pícara GC.) // miembro viril // (delinc.) Ladrón aún no conocido por la Policía.
 PIOLADA: (pop.) Astucia, viveza, ardid.
-PIOLIN: (pop.) Cordelito (BRA)., cordel delgado de algodón o cáñamo // vesr. de limpio; aseado // vivo, picaro // persona sin antecedentes judiciales ni policiales. : PIOLINES: (pop.) Cabellos, pelos de la cabeza.
+PIOLIN: (pop.) Cordelito (BRA)., cordel delgado de algodón o cáñamo // vesr. de limpio; aseado // vivo, picaro // persona sin antecedentes judiciales ni policiales.
+PIOLINES: (pop.) Cabellos, pelos de la cabeza.
 PIOLÍSIMO/MA: (pop.) Super. de Piola.
 PIOLITA: (pop.) Dinún. de Piola.
 (BRA.).
 PIOLÓN: (pop.) Aument. de Piola.
-PIONERO: (ingi. Pionneer) Precursor en un descubrimiento o empresa.
+PIONERO: (ingl. Pionneer) Precursor en un descubrimiento o empresa.
 PIONONO: (pop.) Piojo (LCV.) // masa de confitería arrollada y rellena con crema, y a su vez cubierta con chocolate en la parte superior.
 PIORESNADA: (pop.) Amante, concubino/na, esposo/sa.
 PIPERMIN: (fr. pipermint) Licor de menta.
@@ -10629,9 +10657,11 @@ PIRIGUNDÍN: (pop.) Igual que Peringundín.
 PIRIPIPÍ: (voz guar. onomatopéyica) Ametralladora.
 PIRO: (lunf.) Despido de un empleo // expulsión // escape, huída, fuga, partida.
 PIROBADO/DA: (lunf.) Fornicado // violado.
-PIROBADOR/RA: (lunf.) Individuo que piroba // mujer ardiente y sensual (LCV.) PIROBAR: (lunf.) Tener contacto sexual (VB.), copular.
+PIROBADOR/RA: (lunf.) Individuo que piroba // mujer ardiente y sensual (LCV.) 
+PIROBAR: (lunf.) Tener contacto sexual (VB.), copular.
 PIROBAR DE ARRIBA: (lunf.) Fornicar sin pagar (VB.)
-PIROBAR DE OJO: (lunf.) Copular gratuitamente en un prostíbulo (VB.) PIROBO: (lunf.) Coito (LCV) // violación.
+PIROBAR DE OJO: (lunf.) Copular gratuitamente en un prostíbulo (VB.) 
+PIROBO: (lunf.) Coito (LCV) // violación.
 PIROPEAR: (pop.) Requebrar, decir piropos.
 PIROPEO: (pop.) Acción de piropear.
 PIROPO: (pop.) Requiebro // lisonja.
@@ -10785,7 +10815,7 @@ PODRIR: (pop.) Producir fastidio, enojo, disgusto, molestias.
 POGRU: (lunf.) Vesr. de Grupo // embuste, mentira.
 POINTER: (ingl.) Perro de caza de pelo corto, orejas caídas y muy rápido.
 POLAINAS: (pop.) Contrariedades, inconveniente // chasco // fastidio.
-POLCA: (pop.) Baile de parejas europeo que se popularizó en nuestro país a mediados del siglo pasado. Subsiste en algunas partes del interior con variantes denominadas: la Polca de la silla; y la Polca del pavo. La polca correntina ha dado origen al Chamamé.
+POLCA: (pop.) Baile de parejas europeo que se popularizó en nuestro país a mediados del siglo pasado. Subsiste en algunas partes del interior con variantes denominadas la "Polca de la silla"; y la "Polca del pavo". La polca correntina ha dado origen al Chamamé.
 POLCA DEL ESPIANTE: (lunf.) Evasión.
 POLECÍA: (pop.) Policía.
 POLEN: (lunf.) Judío; hebreo.
@@ -11213,7 +11243,8 @@ PURRETADA: (pop.) Grupo de niños; reunión de muchachos (LCV.) // gran cantidad
 PURRETE/TA: (pop.) Niño (LCV.), muchacho (LCV.), chiquillo.
 PUSHER: (drog.) Traficante capitalista de drogas.
 ¡PUTA!: (pop.) Imprecación; interjección de disgusto, fastidio o enojo, extrañeza o admiración (TG.)
-PUTA DESOREJADA: (pop.) Ramera insigne (VB.) PUTADA: (pop.) Acción malintencionada.
+PUTA DESOREJADA: (pop.) Ramera insigne (VB.) 
+PUTADA: (pop.) Acción malintencionada.
 PUTANA: (ital. puttánea) Prostituta.
 PUTAÑEAR: (pop.) Frecuentar prostitutas.
 PUTAÑERO: (pop.) Individuo afecto a frecuentar prostitutas.
@@ -11226,7 +11257,7 @@ PUTERÍO: (pop.) Conjunto de prostitutas // lugar de reunión de las mismas.
 PUTILLA: (pop.) Prostituta.
 PUTO: (pop.) Pederasta pasivo masculino (VB.).
 PUTÓN/NA: (pop.) Supefl. de Puto/ta.
-PUTT: (ingI.) Golpe suave a la pelota en el golf, para dirigirla al hoyo.
+PUTT: (ingl.) Golpe suave a la pelota en el golf, para dirigirla al hoyo.
 PUTTING: (ingt.) Golpear la pelota de golf con el palo de juego, para dirigirla hacia el hoyo.
 PUZZLE: (ingl.) Embrollo, acertijo, problema de difícil solución // juego de rompecabezas consistente en recomponer una figura combinando trozos de madera o cartón, regulares o no, cada uno de los cuales forma parte de un dibujo o grabado.
 QUAQUER: (ingl. Quaker Oats) Avena preparada para su consumo en sopas y alimentos (por la marca de gran difusión de la firma que la elabora).
@@ -11303,7 +11334,8 @@ QUEDARSE EN CAMISA: (pop.) Perder todo lo que se poseía.
 QUEDARSE EN CUEROS: (pop.) Igual que Quedarse en camisa.
 QUEDARSE EN EL MOLDE: (pop.) No inmutarse, permanecer impasible, quieto // no intervenir en una situación en la que se podía hacerlo.
 QUEDARSE EN LOS HUESOS: (pop.) Estar muy flaco o débil.
-QUEDARSE FRÍO: (pop.) Sorprenderse de ver u oír lo que no se esperaba (TG.) QUEDARSE FRITO: (pop.) Dormirse.
+QUEDARSE FRÍO: (pop.) Sorprenderse de ver u oír lo que no se esperaba (TG.) 
+QUEDARSE FRITO: (pop.) Dormirse.
 QUEDARSE HACIÉNDOSE CRUCES: (pop.) Asustarse, pasmarse.
 QUEDARSE LIMPIO: (pop.) Quedarse sin dinero.
 QUEDARSE MOSCA: (pop.) Igual que Quedarse en el molde.
@@ -11457,10 +11489,11 @@ RAJADORA: (pop.) Motocicleta (REV. P.).
 RAJADURA: (pop.) Escape, huída, fuga, evasión // acto y efecto de Rajar.
 RAJAMIENTO: (pop.) Huída(REV. P.) disparada (REV. P.); igual que Rajadura.
 RAJAR: (pop.) Correr (BRA.) // escapar (YAC.), fugar, huir (REV.P.) // despedir, expulsar; echar a una persona.
-RAJAR UNA PUTEADA: (pop.) Insultar a otro con la expresión: Hijo de puta.
+RAJAR UNA PUTEADA: (pop.) Insultar a otro con la expresión "Hijo de puta".
 RAJARSE: (pop.) Desaparecer precipitadamente; alejarse con rapidez, irse, escaparse, fugarse.
 RAJE: (pop.) Acto y efecto de Rajar.
-¡RAJEMOS!: (pop.) ¡Vayámonos!; ¡marchémonos! RAJUÑADO: (pop.) Arañado; herido con las uñas.
+¡RAJEMOS!: (pop.) ¡Vayámonos!; ¡marchémonos! 
+RAJUÑADO: (pop.) Arañado; herido con las uñas.
 RAJUÑAR: (pop.) Arañar, rasguñar.
 RAJUÑO: (pop.) Arañazo; lesión producida con las uñas.
 RALENTI: (fr.: Retardado, lento) Cámara lenta; proyección cinematográfica realizada en forma más lenta que la del rodaje con que se efectuó // funcionamiento del motor de un automóvil a velocidad mínima.
@@ -11555,7 +11588,7 @@ RATERO/RA: (est. y pop.) Estudiante o empleado que falta a clase o a sus obligac
 RATI: (pop.) Vesr. de Tira // (drog.) pesquisa, policía.
 RATING: (ingl.) Cantidad o porcentaje estimado de personas que presencian un espectáculo de televisión, en un momento dado y en un determinado Canal, realizado con fines estadísticos // calificación de un programa televisivo.
 RATITA BLANCA: (pop.) Prostituta que busca sus clientes en confiterías del centro de la ciudad.
-RATÓN: (pop.) Denominación que se dió a los automóviles alemanes, marca Messerschmitt, con capacidad para dos personas: una adelante y otra atrás, provisto de tres ruedas, motor trasero y carrocería baja; también a los automóviles BMW de reducido tamaño, a los que se accedía por la puerta colocada al frente, con capacidad para dos personas // persona falta de recursos.
+RATÓN: (pop.) Denominación que se dió a los automóviles alemanes, marca Messerschmitt, con capacidad para dos personas, una adelante y otra atrás, provisto de tres ruedas, motor trasero y carrocería baja; también a los automóviles BMW de reducido tamaño, a los que se accedía por la puerta colocada al frente, con capacidad para dos personas // persona falta de recursos.
 RATÓN DE BIBLIOTECA: (pop.) Persona que frecuenta en forma asidua una biblioteca y sus conocimientos son adquiridos por sus lecturas en ella.
 RATÓN DE PANADERÍA: (pop.) Blanco.
 RATONA: (pop.) Mesa muy baja.
@@ -11629,7 +11662,7 @@ RECONOCIMIENTO: (polic.) Antigua concurrencia de personal policial al Departamen
 RECONTRA: (pop.) Objeción // contestación grosera.
 RECORD: (ingl.) Máximo rendimiento conocido y registrado de un deporte // proeza.
 RECORDMAN: (ingl.) Persona que ha realizado un record deportivo.
-RECORRER EL ESPINEL: (ingi.) Igual que Ir a la pesca // probar fortuna amorosa.
+RECORRER EL ESPINEL: (ingl.) Igual que Ir a la pesca // probar fortuna amorosa.
 RECORTADA: (pop.) Arma de fuego cuyo cañón ha sido acortado reduciéndole la longitud.
 RECORTADO: (pop.) Judío, hebreo.
 RECOVA: (pop.) Corredor externo de un edificio con arcadas y techo.
@@ -11860,7 +11893,7 @@ RESPIRAR: (pop.) Descansar // cobrar aliento, o ánimo // aliviarse de una pena 
 RESPIRAR POR LA HERIDA: (pop.) Reaccionar a causa de una ofensa recibida.
 RESPIRO: (pop.) Descanso durante un trabajo // plazo o prórroga que se obtiene // alivio de una pena o dolor.
 RESPLANDOR: (pop.) Lucimiento; gloria // afeite femenino.
-RESACADO/DA: RESPONSO: (pop.) Regario; reto; reprimenda.
+RESPONSO: (pop.) Regario; reto; reprimenda.
 RESTAR: (futb.) Igual que Despejar // (pop.) quitar // quedar // faltar.
 RESTO: (pop.) Remanente de dinero // lo que queda de un patrimonio // reserva de fuerzas que se posee // (jgo.) última cantidad de dinero para apostar en un juego.
 RESTORATER: (fr. Restaurateur) Dueño o administrador de restorán muy experto en su conducción y en la preparación de las comidas, lo que él dirige.
@@ -11951,7 +11984,7 @@ RIFAR: (futb.) Igual que Bartolear (última acepción).
 RIFARSE: (pop.) Regalarse // venderse.
 RIFLERO: (pop.) Antigua denominación en el siglo pasado dado en nuestro país a los ciudadanos que armados de rifles intervenían en movimientos armados // Sombrero de paja de copa cilíndrica y baja, y ala ancha plana, después denominado rancho.
 RIFLES: (pop.) Calzoncillos largos.
-REVOLCÓN: RIGIDEZ: (pop.) Probidad rigurosa.
+RIGIDEZ: (pop.) Probidad rigurosa.
 RÍGIDO: (pop.) Severo, inflexible.
 RIGO: (pop.) Apoc. de Rigoleto // Jorobado (REV. P.), corcovado, giboso.
 RIGODON: (fr.) Especie de contradanza que se bailaba antiguamente con participación de varias parejas.
@@ -12271,7 +12304,7 @@ SALSA: (pop.) Castigo, paliza, zurra.
 SALSA GOLF: (pop.) Salsa elaborada con mayonesa, ketchup y algo de mostaza, para sazonar comidas.
 SALTAR: (pop.) Dejar contra lo voluntad un empleo o cargo // reaccionar con rapidez // freir muy ligeramente un alimento.
 SALTAR A LA VISTA: (pop.) Ser muy evidente; notarse mucho una cosa.
-SANGRAR: SALTAR EL CERCO: (pop.) Unirse a otro bando o tendencia.
+SALTAR EL CERCO: (pop.) Unirse a otro bando o tendencia.
 SALTAR EL DIEZ: (drog.) Comenzar a entrar la sangre en la jeringa, por estar ubicada la aguja en una vena.
 SALTAR LAS LÁGRIMAS: (pop.) Compungirse // enternecerse // echar a llorar de improviso.
 SALTIMBANQUI: (ital. Saltimbanco) Equilibrista // titiritero // prestidigitador // vendedor ambulante de remedios de hierbas // volatinero (FJS.) // maromero (FJS.), que actúa sobre un tablado o vehículo de feria en feria.
@@ -12435,7 +12468,7 @@ SE PUDRIÓ TODO: (pop.) Se arruinó un asunto.
 SE RECIBE TIERRA: (pop.) Expresión alusiva a aceptar el aporte de cualquier cosa.
 SEBO: (pop.) Holganza, haraganería, pereza // (delinc.) auxiliar del delito que sirve para atraer a las personas que quieren perjudicar los malvivientes (LCV.) y que los rematadores poco escrupulosos utilizan mucho (LCV.).
 SEBÓN/NA: (pop.) Haragán, holgazán; indolente, perezoso.
-SECA: (pop.) Sequía // reverso de una moneda (por Ceca: casa de moneda donde se fabricaban las mismas) // persona aburrida, cansada, fastidiada // (drog.) pitada de cigarrillo de marihuana.
+SECA: (pop.) Sequía // reverso de una moneda (por Ceca, casa de moneda donde se fabricaban las mismas) // persona aburrida, cansada, fastidiada // (drog.) pitada de cigarrillo de marihuana.
 SECANTE: (pop.) Persona que aburre, molesta, fastidia o cargosea.
 SECAR: (pop.) Cansar, hartar, fastidiar, aburrir // arruinar económicamente.
 SECARSE: (pop.) Fastidiarse, aburrirse // arruinarse económicamente // (jgo.) perder todo el dinero en el juego; perder en forma continuada.
@@ -12628,7 +12661,7 @@ SHOT: (futb.) Igual que Chutazo.
 SHOTEAR: (futb.) Igual que patear o tirar.
 SHOW: (ingl.) Espectáculo; número; exhibición artística con música y baile público o por televisión // algo poco serio.
 SHOWMAN: (ingl.) Persona del sexo masculino que presenta un espectáculo.
-SHOWOMAN: (ingi.) Persona del sexo femenino que presenta un espectáculo.
+SHOWOMAN: (ingl.) Persona del sexo femenino que presenta un espectáculo.
 SHRAPNEL: (apellido de su inventor) Obús que lanza balas al estallar (LS.).
 SHÚA: (delínc.) Ganzúa, llave en general (AD.).
 SCHUCA: (lunf.) Maniquí utilizado por los carteristas, provisto de cascabeles, usado para practicar // bolsillo (C. y P.), bolsillo interior del saco para cigarrillos.
@@ -12991,7 +13024,7 @@ SUJETO: (pop.) Persona innominada. También se usa la expresión cuando no se qu
 SULFURADO/DA: (pop.) Irritado.
 SULFURARSE: (pop.) Irritarse.
 SULFUROSO/SA: (pop.) Igual que Sulfurado/da; cabrero (JAS).
-SULQUI: (ingI. Sulky) Coche de campo liviano, de dos ruedas grandes con un asiento para dos personas, con o sin capota, provisto de dos varas para ser tirado por un solo caballo ubicado entre ellas.
+SULQUI: (ingl. Sulky) Coche de campo liviano, de dos ruedas grandes con un asiento para dos personas, con o sin capota, provisto de dos varas para ser tirado por un solo caballo ubicado entre ellas.
 SULTÁN: (pop.) Traficante de blancas (LCV.), caften (LCV.); tenebroso (LCV.).
 SULTANA: (pop.) Mujer hermosa, que viste bien (LCV.) // mantenida (JAS) // administradora o encargada de prostíbulo.
 SUMARIO: (pop.) Periódico; diario (LCV.); rotativo (LCV.) // (delinc.) prontuario (JAS), suma (JAS); proceso breve (JAS).
@@ -13095,7 +13128,7 @@ TAIMARSE: (pop.) Volverse taimado (FJS.) // ponerse hosco.
 TAITA: (pop.) Padre // matón (YAC.); individuo corajudo, prepotente y provocativo; guapo (BRA.); hombre malo, corajudo y valiente (LCV.).
 TAJADA: (pop.) Soborno // porción (JAS) // provecho.
 TAJADERO: (pop.) Poncho (JAS) // paragüas (JAS); sombrilla (JAS).
-TACONEO: TAJO: (drog.) Mujer.
+TAJO: (drog.) Mujer.
 TAL PARA CUAL: (pop.) Semejanza moral de dos personas.
 TAL POR CUAL: (pop.) Expresión despectiva hacia una persona.
 TALADRAR: (pop.) Herir los oídos con sonidos agudos o desagradables.
@@ -13243,7 +13276,8 @@ TAYAMERDA: (lunf.) Igual que Tallamerda // (carc.) varilla metálica con una pun
 TAYAR: (jgo.) Igual que Tallar. (lunf. y jgo.) Igual que Tallarín.
 TBC: (medic.) Tuberculosis pulmonar.
 TC: (dep.) Turismo de carretera.
-TCHINGHIANE: Jerga delincuente en Grecia. TÉ: (pop.) Coñac // (drog.) Infusión de marihuana.
+TCHINGHIANE: Jerga delincuente en Grecia. 
+TÉ: (pop.) Coñac // (drog.) Infusión de marihuana.
 TE EMBOCO: (juv.) Te pego // te pongo.
 TE PONGO: (juv.) Igual que Te emboco.
 TE ESPERO EN LA ESQUINA: (pop.) Expresión de desafío a una pelea.
@@ -13827,7 +13861,7 @@ TOYUFA: (pop.) Vesr. de Falluto.
 TRABA: (pop.) Sujetador de corbata sobre la camisa // estorbo; impedimento.
 TRABADO/DA: (pop.) Tartamudo (FJS.) // situación de los animales que al fornicar quedan prendidos por algun tiempo por los órganos sexuales.
 TRABAJADOR DE SANTO: (delinc.) Ladrón de domicilios inhábil o torpe.
-TRABAJAR: (delinc.) Hurtar (LMD.); robar en el sentido más amplio y general de la palabra (AD.); laburar (AD.); cometer un delito contra la propiedad // (lunf.) engañar, acción de apoderarse de lo ajeno (LCV.) // (pop.) conquistar la buena voluntad de otro: preparar su ánimo para inclinarlo a favor de uno // (drog.) adulterar drogas para obtener mayor rendimiento económico.
+TRABAJAR: (delinc.) Hurtar (LMD.); robar en el sentido más amplio y general de la palabra (AD.); laburar (AD.); cometer un delito contra la propiedad // (lunf.) engañar, acción de apoderarse de lo ajeno (LCV.) // (pop.) conquistar la buena voluntad de otro, preparar su ánimo para inclinarlo a favor de uno // (drog.) adulterar drogas para obtener mayor rendimiento económico.
 TRABAJAR A LA AMERICANA: (delinc.) Asaltar a mano armada.
 TRABAJAR A LA GURDA: (delinc.) Robar torpemente.
 TRABAJAR A UNA MUJER: (pop.) Seducirla, enamorarla.
@@ -14555,7 +14589,7 @@ VISTEADA: (pop.) Esgrima de cuchillo del hombre de campo, como ejercitación y p
 VISTEAR: (pop.) Simular un duelo a cuchillo sin intención de herir, empleando armas simuladas u objetos inofensivos, o solo con las manos, para ejercitar la vista y la agilitad con el cuchillo.
 VISTEO: (pop.) Acción y efecto de Vistear.
 VITRINA: (pop.) Antiparras (JAS).
-VITRIOLO: (lunf:) Vidrio.
+VITRIOLO: (lunf.) Vidrio.
 VlTRO: (fr. Vitraux) Vitral; vidriera o panel de vidrios de colores, originalmente en aberturas de los muros especialmente de iglesias y catedrales, para iluminación. Hoy motivo decorativo de comercios y viviendas, a veces presentados en cuadros para colgar o sobre paredes con iluminación posterior.
 VITROLA: (pop.) Igual que Victrola.
 VITROLERA: (pop.) Igual que Victrolera.
@@ -14579,7 +14613,8 @@ VIVIR DE LA CAZA Y DE LA PESCA: (pop.) Vivir sin trabajar, pidiendo ayudas.
 VIVIR DE LA PIJOTA: (pop.) Obtener ganancias con ventas al menudeo.
 VIVIR DE MILAGRO: (pop.) Haber superado peligros // subsitir dificultosamente.
 VIVIR DE TROMPA: (pop.) Pasar la vida de agregado (LCV.) // divertirse o comer a costillas de otro (LCV.).
-VlVIR EN LAS NUBES: (pop.) Ser un soñador; un aespistado; no apercibirse de la realidad. VlVIR EN OTRO MUNDO: (pop.) Estar distraído, desatento; ajeno a lo que se habla o hace a su alrededor.
+VlVIR EN LAS NUBES: (pop.) Ser un soñador; un aespistado; no apercibirse de la realidad. 
+VlVIR EN OTRO MUNDO: (pop.) Estar distraído, desatento; ajeno a lo que se habla o hace a su alrededor.
 VIVIR LORELEY: (pop.) Vivir sin preocupación (JC.), en forma holgada.
 VIVIR METIDO EN SU CONCHA: (pop.) Vivir retraído (VB.).
 VIVIR POR DONDE EL DIABLO PERDIO EL PONCHO: (pop.) Vivir muy lejos, o no saber donde.
@@ -14810,7 +14845,7 @@ ZAMBOANGUEÑO: Dialecto criollo de base hispánica con elementos indígenas de C
 ZAMBULLO: (carc.) Igual que Sambullo; bacín (JAS); orinal (VB.) // (pop.) persona de abdomen prominente.
 ZAMPABOLLOS: (pop.) Comilón, tragón; persona que come con gula // zampatortas. 
 ZAMPAR: (pop.) Dar o aplicar un golpe (REV. P.) con violencia // endilgar, enjaretar // meter una cosa en otra en forma apurada // decir algo abruptamente // arrojar.
-ZAMPARSE: (pop.) Entrar rápido (JAS); meterse de golpe y porrazo (JAS) en un lugar; entrar a alguna : : arte (REV. P.) en forma impensada.
+ZAMPARSE: (pop.) Entrar rápido (JAS); meterse de golpe y porrazo (JAS) en un lugar; entrar a alguna parte (REV. P.) en forma impensada.
 ZAMPATORTAS: (pop.) Igual que Zampabollos // persona que su aspecto, rostro y comportamiento revela incapacidad, falta de educación y torpeza // monaguillo (JAS).
 ZANAGORIA: (pop.) Sirviente (JAS); otario (JAS); tonto (REV. P.). lgual que Zanahoria y Sanagoria.
 ZANAHORIA: (pop.) Metáf. por pene // majadero; bobo; imbécil (LS.); torpe (LS.); pobre diablo (LS.) // peón de circo que además de su desempeño como tal, participa vestido de uniforme, en el desfile de presentación de los artistas // comparsa // compañero del payaso.
