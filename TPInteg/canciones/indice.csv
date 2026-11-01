@@ -1,4 +1,4 @@
-ID;Canción;Año;Autor(es);Fuente;Tipo(0= tradicional |1 =nuevo tango canción)
+ID;Canción;Año;Autor(es);Fuente;Tipo(0=A1, 1=B1, 2=A2, 3,B2) tradicional |1 =nuevo tango canción)
 1;A media luz;1924;Edgardo Donato y Carlos César Lenzi;todotango.com;0
 2;Caminito;1926;Juan de Dios Filiberto y Gabino Coria Peñaloza;todotango.com;0
 3;Che, papusa, oí;1927;Gerardo Matos Rodríguez y Enrique Cadícamo;todotango.com;0
@@ -6,9 +6,9 @@ ID;Canción;Año;Autor(es);Fuente;Tipo(0= tradicional |1 =nuevo tango canción)
 5;Bandoneón arrabalero;1928;Juan Bautista Deambroggio y Pascual Contursi;todotango.com;0
 6;Yira, yira;1929;Enrique Santos Discépolo;letras.com;0
 7;Clavel del aire;1930;Juan de Dios Filiberto y Fernán Silva Valdés;letras.com;0
-8;Cambalache;1934;Enrique Santos Discépolo;letras.com;0
+8;;;;;0
 9;Mi Buenos Aires querido;1934;Carlos Gardel y Alfredo Le Pera;letras.com;0
-10;Sus ojos se cerraron;1935;Carlos Gardel y Alfredo Le Pera;letras.com;0
+10;;;;;0
 11;Naftalina;1999;Claudia Levy, Alejandro Terán;todotango.com;1
 12;Fuiste primavera;1999;Claudia Levy, Alejandro Terán;todotango.com;1
 13;Una vez;1999;Claudia Levy, Alejandro Terán;todotango.com;1
@@ -18,3 +18,24 @@ ID;Canción;Año;Autor(es);Fuente;Tipo(0= tradicional |1 =nuevo tango canción)
 17;Una rosa y un farol;1997;Acho Estol;todotango.com;1
 18;La patota;1997;Acho Estol;todotango.com;1
 19;La bestia potenciada;2000;Acho Estol;todotango.com;1
+20;;;;;0
+21;Sus ojos se cerraron;1935;Carlos Gardel y Alfredo Le Pera;letras.com;3
+22;Cambalache;1934;Enrique Santos Discépolo;letras.com;3
+23;;;;;3
+24;;;;;3
+25;;;;;3
+26;;;;;3
+27;;;;;3
+28;;;;;3
+29;;;;;3
+30;;;;;4
+31;;;;;4
+32;;;;;4
+33;;;;;4
+34;;;;;4
+35;;;;;4
+36;;;;;4
+37;;;;;4
+38;;;;;4
+39;;;;;4
+40;;;;;4
