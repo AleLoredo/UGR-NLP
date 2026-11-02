@@ -7993,6 +7993,7 @@ LUDO: (jgo.) Juego de fichas sobre un tablero, que se corren según puntos deter
 LUEGO: (pop.) Además (TG.) // en segundo lugar (TG.) // inmediatamente (TG.), sin tardanza (TG.), en seguida.
 LUEGUITO: (pop.) Dim. de Luego. Muy prontamente y sin dilación (TG.).
 LUJO: (pop.) Habilidad // abundancia, exceso.
+LUJO DEL AMBIENTE: (lunf.) abundancia del hampa.
 LUMBRERA: (pop.) Cabeza // persona muy notable por su inteligencia // lumbre.
 LULINGO: (pop.) Petimetre (BRA.).
 LULLIR: (lunf.) Igual que Luyir.
