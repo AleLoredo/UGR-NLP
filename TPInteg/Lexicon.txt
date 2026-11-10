@@ -1047,6 +1047,7 @@ ASALTO: (pop.) Fiesta que se improvisa en el domicilio de otro, llevando los par
 ASAR: (lunf.) Obligar con promesas, o amenazas a que una persona haga algo, de una declaración o manifieste lo que sabe, y que es de interés conocer para quienes lo interrogan (LCV).
 ASEGURAR: (futb.) Contener la pelota el arquero.
 ASFALTO: (pop.) Experiencia.
+ASÍ NOMÁS: (lunf.)  sin mayor esmero o esfuerzo necesario
 ASILO: (pop. y políc.) Cárcel de mujeres contraventoras de la Policía Federal Argentina, prisión de mujeres (YAC.).
 ASNAF: (lunf.) Ausencia, desaparición; alejamiento // nada, negación // reparto por mitades // bisexual.
 ASPA: (pop.) Cuerno de vacuno.
@@ -7412,6 +7413,7 @@ JUNAN: (lunf.) acción de junar
 JUNAR: (lunf.) Ver (LCV.), mirar disimuladamente, percibir // vigilar (LCV.), reconocer, explorar (LCV.), acechar, espiar // entender (BRA.).
 JUNAR EL ESPEJEIME: (lunf.) Comprender un asunto // conocer el elemento que se trata.
 JUNARSE: (lunf.) Mirarse recíprocamente (BRA.).
+JUNASTE: (lunf.) conjugación de la acción de junar
 JUNIOR: (íngl.) Deportista comprendido entre los 17 y los 21 años // el más joven entre dos personas del mismo nombre.
 JUNTA: (pop.) Compañía; acompañantes.
 JUNTAHUESOS: (pop.) Médico, especialmente el traumatólogo.
