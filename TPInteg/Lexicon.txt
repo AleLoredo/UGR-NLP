@@ -3632,6 +3632,7 @@ CORTARLA: (pop.) Dejar de molestar.
 CORTARSE: (pop.) Apartarse o separarse de los amigos o de una reunión // tajearse, herirse morirse // (fútb.) Igual que Burlar.
 CORTE: (delinc.) "Cortafierro" (AD) // cuchillo(LCV), arma blanca confeccionada en la cárcel con elementos precarios // (mus.) Figura danzante en el tango (LCV), figura coreográfica en el tango (JAP), firulete que se hace bailando el tango (JAS) // (pop.) Atención que se da o presta a otro // herida o cicatriz en la cara producida con arma blanca // ostentación (JAP), alarde // (drog.) Añadir otra sustancia a la cocaína para aumentar su cantidad y hacerla menos fuerte.
 CORTE DE MANGA: (pop.) Ademán o gesto despectivo o provocativo poniendo una mano sobre la coyuntura del otro brazo, flexionando éste a la vez.
+CORTE DE ROSTRO: (pop.) Ausencia de reciprocidad. // Rechazo catagorico.    
 CORTELLI: (pop.) Igual que Cortina.
 CORTINA: (pop.) Corto (JAS) // lo que cubre algo.
 CORTO/TA: (pop.) Persona de baja estatura.
@@ -8988,7 +8989,7 @@ MORCILLA: (pop.) Pene // agregado que se hace por cuenta de un actor en la obra 
 MORCILLAR: (juv.) Franelear.
 MORCILLERO/RA: (pop.) Actor que hace morcillas.
 MORDAZA: (pop.) Madera cilíndrica de unos 50 centímetros de largo, gruesa, que se coloca en la boca de los animales para sujetarlos. Son usadas por ladrones de ganado.
-MORDER: (pop.) Conseguir lo que se desea (LCV.) // aceptar una proposición (LCV.) // ser convencido // ser sobornabo // recibir la parte que le corresponde al participante de un hecho ilícito.
+MORDER: (pop.) Conseguir lo que se desea (LCV.) // aceptar una proposición (LCV.) // ser convencido // ser sobornado // recibir la parte que le corresponde al participante de un hecho ilícito.
 MORDER EL ANZUELO: (pop.) Caer en la trampa // aceptar una proposición engañosa.
 MORDER EL FRENO: (pop.) Contenerse.
 MORDER LA CARNADA: (pop.) Igual que morder (segunda acepción).
@@ -9243,7 +9244,8 @@ NEGRA: (pop.) Mujer humilde // mujer amada // tratamiento afectuoso a una mujer 
 NEGRADA: (pop.) Muchedumbre de negros (LS.) // grupo de gente humilde, especialmente pobre // dicho o cosas de negros.
 NEGRERO: (pop.) Persona dura y cruel con sus subordinados // explotador del trabajo ajeno, pagando reducido salario o exigiendo excesivas jornadas de labor.
 NEGRO: (pop.) Tratamiento afectuoso // dólar paralelo o clandestino // parte del sueldo que no figura en planilla // sobreprecio de un producto que no figura en la factura // autor anónimo de un trabajo literario que firma un tercero.
-NENE/NA: (pop.) Niño, niña // individuo temible por sus acciones.
+NENE: (pop.) Niño // individuo temible por sus acciones.
+NENA: Femenino de nene.
 NERVIO: (pop.) Fuerza, vigor.
 NERVIOSA: (pop.) Galera (LCV.); sombrero duro (LCV.), galerita, bombín, galera de copa alta.
 NEUMÁTICOS: (pop.) Pechos de mujer.
@@ -11922,7 +11924,10 @@ RETINTES: (pop.) Vueltas en una conversación.
 RETIRADA: (pop.) Escape, huída, fuga.
 RETIRAR LOS EMBAJADORES: (pop.) Suspender las relaciones amistosas con otra persona.
 RETINTÍN: (pop.) Vueltas o rodeos en una conversación.
-RETOBADO/DA: (pop.) Objeto forrado en cuero // persona enojada, disgustada // terco, porfiado // altanero // impertinente, rebelde // taimado e hipócrita (LS.).
+RETOBADA: femenino de retobado.
+RETOBADO: (pop.) Objeto forrado en cuero // persona enojada, disgustada // terco, porfiado // altanero // impertinente, rebelde // taimado e hipócrita (LS.).
+RETOBAO: locución arrabalera de retobado.
+RETOBA'O: idem retobado.
 RETOBAR: (pop.) Forrar un objeto en cuero // enojar, disgustar // tairnar // protestar // porfiar.
 RETOBARSE: (pop.) Enojarse (REV. P.); disgustarse (REV. P.) // rebelarse // irritarse en grado sumo // resistirse.
 RETOBE: (pop.) Enojo // reacción.
@@ -13614,6 +13619,7 @@ TIRA EMPLASTICA: (pop.) Esparadrapo; tafetán inglés (LS.).
 TIRA Y AFLOJA: (pop.) Alternar el rigor con la suavidad // puja.
 TIRABOLA: (estud.) Estudiante secundario en viaje de Primavera o vacaciones escolares en Bariloche.
 TIRABOSQUI: (pop.) Igual que Tira (por la similitud con el apellido Tiraboschi).
+TIRA LA CHANCLETA: Acción efectiva de tirar la chancleta.
 TIRADA: (pop.) Trastada (LS.) // burla dañina hecha a otro (LS.) // acción y efecto de tirar.
 TIRADA DE MANGA: (pop.) Pedido de dinero, sablazo.
 TIRADENTES: (pop.) Dentista, odontólogo (por el apodo del patriota de la independencia del Brasil, Joaquín José da Silva Xavier siglo XVIII por su profesión de odontólogo) // policía (YAC.) (por el parecido con el vocablo lunfardo Tira).
